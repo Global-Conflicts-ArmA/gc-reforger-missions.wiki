@@ -2,7 +2,7 @@
 Welcome to the Globalconflicts.net wiki which is used to the creation of making missions in Arma Reforger.
 
 # Guides
-[[Mission making guides|Mission making guides]]
+[[Mission making guides|Mission making guides]]<br>
 [[Framework guides|Framework guides]]
 
 # Required mods
