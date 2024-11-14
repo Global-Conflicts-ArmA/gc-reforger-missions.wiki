@@ -3,7 +3,7 @@ Welcome to the Globalconflicts.net wiki which is used to the creation of making 
 
 # Guides
 [[Mission making guides|Mission making guides]]<br>
-[[Framework guides|Framework guides]]
+[[TIlW Framework guides|TIlW Framework guides]]
 
 # Required mods
 Below is a full list of required mods that **must** be added to your mission
