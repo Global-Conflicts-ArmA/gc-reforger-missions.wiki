@@ -1,0 +1,8 @@
+This section of the wiki contains guides to help missions makers with the creation of their mission(s).
+
+
+# Making a mission
+* [Creating your first basic mission](https://docs.google.com/document/d/1yRKSkQ0XSYyxI8OqAjnzKEY8OA1gKogqq4VydXl47OY/edit?tab=t.0#heading=h.1ihieny561l9)
+
+# Mod guides/manuals
+* [Reforger lobby mod manual](https://docs.google.com/document/d/195pljq59WzDxrqkkZrm2CbvJ1KLXizS5nARbUrA9wjs/edit?tab=t.0)
