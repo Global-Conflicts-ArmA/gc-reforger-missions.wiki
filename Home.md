@@ -4,6 +4,7 @@ Welcome to the Globalconflicts.net Wiki. Here you'll find guides, scripts, tips 
 # Guides
 * [[Mission making guides|Mission making guides]]
 * [[TIlW Framework guides|TIlW Framework guides]]
+* [[Official Bohemia Interactive guides|Official Bohemia Interactive guides]]
 
 # Mods
 
