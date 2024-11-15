@@ -1,5 +1,5 @@
 # Introduction
-Welcome to the Globalconflicts.net wiki which is used to the creation of making missions in Arma Reforger.
+Welcome to the Globalconflicts.net Wiki. Here you'll find guides, scripts, tips & tricks, all to aid in the creation of making missions for Arma Reforger.
 
 # Guides
 [[Mission making guides|Mission making guides]]<br>
