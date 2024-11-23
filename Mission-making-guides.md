@@ -6,6 +6,7 @@ This section of the wiki contains guides to help missions makers with the creati
 
 # Individual guides
 * [[Adjust loadout of ammo/equipment inventories|Adjust the loadout of storage inventories]]
+* [[Create interactable objects|Create interactable objects]]
 
 
 # Mod guides/manuals
