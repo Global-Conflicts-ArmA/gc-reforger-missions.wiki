@@ -7,7 +7,7 @@ This page will detail how to either add, remove, or edit the inventories of crat
 2. Click the crate, open the object properties, check it's components at the top right for "SCR_UniversalInventoryStorageComponent".<br/>
 If this component is missing, go to the bottom of screen and click "+Add Component", search for "SCR_UniversalInventoryStorageComponent", click this so it adds it.
 3. At the top where all components are, click "SCR_UniversalInventoryStorageComponent".
-4. Click the + symbole next to the "Multi Slots" field.
+4. Click the + symbol next to the "Multi Slots" field.
 5. Open the new menu, click "set class" and choose "InventoryStorageSlot", give the class a name such as Ammo1.
 6. In the new menu that appears, half way down you'll see "Prefab" with a field that says none and three little dots to the right.<br/>
 Click these dots and locate the items you want making sure it ends in file format ".et"
