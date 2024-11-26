@@ -6,7 +6,7 @@ This section of the wiki contains guides to help missions makers with the creati
 
 # Individual guides
 ## Objects
-* [[Adjust loadout of ammo/equipment inventories|Adjust the loadout of storage inventories]]
+* [Adjust the loadout of storage inventories|Adjust the loadout of storage inventories]]
 * [[Create interactable objects|Create interactable objects]]
 ## Environmental
 * [[Set the weather|Set the weather]]
