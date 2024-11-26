@@ -12,7 +12,7 @@ This section of the wiki contains guides to help missions makers with the creati
 * [[Set the weather|Set the weather]]
 ## Characters
 ### General
-[[Setting formations|Setting formations]]
+* [[Setting formations|Setting formations]]
 ### Players
 ### AI
 
