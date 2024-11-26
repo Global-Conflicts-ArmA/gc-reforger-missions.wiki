@@ -10,6 +10,11 @@ This section of the wiki contains guides to help missions makers with the creati
 * [[Create interactable objects|Create interactable objects]]
 ## Environmental
 * [[Set the weather|Set the weather]]
+## Characters
+### General
+[[Setting formations|Setting formations]]
+### Players
+### AI
 
 
 # Mod guides/manuals
