@@ -5,8 +5,11 @@ This section of the wiki contains guides to help missions makers with the creati
 * [Creating your first basic mission](https://docs.google.com/document/d/1yRKSkQ0XSYyxI8OqAjnzKEY8OA1gKogqq4VydXl47OY/edit?tab=t.0#heading=h.1ihieny561l9)
 
 # Individual guides
+## Objects
 * [[Adjust loadout of ammo/equipment inventories|Adjust the loadout of storage inventories]]
 * [[Create interactable objects|Create interactable objects]]
+## Environmental
+* [[Set the weather|Set the weather]]
 
 
 # Mod guides/manuals
