@@ -11,6 +11,7 @@ This section of the wiki contains guides to help missions makers with the creati
 ## Environmental
 * [[Set the weather|Set the weather]]
 ## Characters
+* [[Custom faction creation|Custom faction creation]]
 ### General
 * [[Setting formations|Setting formations]]
 ### Players
