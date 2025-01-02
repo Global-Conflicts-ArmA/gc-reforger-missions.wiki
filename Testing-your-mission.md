@@ -10,7 +10,11 @@ This page will contain various information on how to achieve this and what to ch
 Typically these are run on a separate computer, but can be hosted from your own by using the Arma Reforger Server tools for the purposes of testing.
 - Note: Running a dedicated server will launch as separate process, so it's recommended your computer has **at least 4GB spare of RAM** and an okay CPU not currently on high load.
 
-## Test my mission
+## Testing my mission
+For the most part when it comes to testing, a listening server will do the trick in alot of instances, but you will always be required to do at least one full test on a dedicated server for all intents and purposes.
+
+* **Quick play:**
+
 
 ## Checklist
 * **End conditions:** Do the missions end conditions function as intended? (If you have several win conditions for a team do they trigger in an appropriate fashion without triggering the mission to end early)
