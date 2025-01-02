@@ -49,11 +49,11 @@ To run a dedicated server, go to the top tool bar, plugins>Dedicated server tool
 **Dedicated server Setup**
 1. Go to the top tool bar, plugins>Dedicated server tool.
 2. You'll see a field called Config. Click the Set class button and choose `DedicatedServerPluginCLI_Server`
-3. In the world field, click the three dots and navigate to your missions .et world field.
+3. In the world field, click the three dots and navigate to your mission's .et world field.
 4. Skip mission header field, go to admin password and enter any password you'll remember.
-5. Reference and copy this picture up until the Params field
+5. You'll see a field below admin password asking for the Reforger server tools executable. Go to your Reforger server tool directory and select the ArmaReforgerServerDiag.exe, typically found in`\steamapps\common\Arma Reforger Server\ArmaReforgerServerDiag.exe`
+6. Reference and copy this picture up until the Params field
 ![dedicatedtool](https://github.com/user-attachments/assets/c4ce4418-09c6-4cdc-b1a3-303188838529)
-6. You'll see a field below admin password asking for the Reforger server tools executable. Go to your Reforger server tool directory and select the ArmaReforgerServerDiag.exe, typically found in`\steamapps\common\Arma Reforger Server\ArmaReforgerServerDiag.exe`
 7. In the peer executable put the Arma Reforger game executable. Go to your Reforger game directory and select the ArmaReforgerSteamDiag.exe, typically found in`\steamapps\common\Arma Reforger\ArmaReforgerSteamDiag.exe`
 8. In both params fields Copy the following line `-addonsDir "C:\Users\TheLocalPub\Documents\My games\ArmaReforger\addons\,C:\Users\TheLocalPub\Documents\My games\ArmaReforgerWorkbench\addons" -addons "Pubs Missions Pack - GC"`<br/>
 You'll see in the above line there are two directory paths, the first one pointing to the Arma Reforger's addon/mod directory followed by the second which points to your workbench project folder. Between each path is a comma ```,``` remember to keep this as it separates the two paths.<br/>
