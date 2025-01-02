@@ -11,3 +11,5 @@ With the prefab placed and selected, in the object properties to the right of th
 ## Additional Support
 
 To cover additional support types, you don't neccessarily need to place additional prefabs. Instead, with the prefab selected, in the object properties to the right of the world editor, click add component. You can add an **SCR_RepairSupportStationComponent** for repair, and a **WCS_RearmSupportStationComponent** for rearm for WCS armaments. Their ranges can be adjusted in the same way as for refuelling.
+
+For repair, also ensure the **Supply Cost Damage Healed** and **Supply Cost Per Fire Rate Reduction** are set to 0.
