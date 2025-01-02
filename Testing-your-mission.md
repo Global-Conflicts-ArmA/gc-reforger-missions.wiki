@@ -1,5 +1,5 @@
 # Description
-Before releasing your mission, it's the reasonability of the mission maker to have taken some level of effort to test their mission.<br/>
+Before releasing your mission, it's the responsibility of the mission maker to have taken some level of effort to test their mission.<br/>
 This page will contain various information on how to achieve this and what to check along the way.
 
 ## The Basic
