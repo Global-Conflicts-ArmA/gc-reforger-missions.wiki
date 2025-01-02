@@ -15,7 +15,7 @@ Below is a full list of required mods that **must** be added to your mission
 
 * [TilW Mission Framework](https://reforger.armaplatform.com/workshop/61F0E6AB2D06B1C6)
 * [Reforger Lobby](https://reforger.armaplatform.com/workshop/5EAF2B0473DB5A99)
-
+* [PSCore](https://reforger.armaplatform.com/workshop/5EE9238E61637E47)
 ## Optional
 All supported/approved mods you can use in your mission(s) can be found at the link below.<br>
 If you wish to use a new mod, go suggest it in the appropriate Discord Channels.
