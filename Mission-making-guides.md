@@ -13,6 +13,7 @@ This section of the wiki contains guides to help missions makers with the creati
 ## Characters
 * [[Custom faction creation|Custom faction creation]]
 ### General
+* [[Repair, Refuel & Rearm|Repair, Refuel & Rearm]]
 * [[Setting formations|Setting formations]]
 ### Players
 ### AI
