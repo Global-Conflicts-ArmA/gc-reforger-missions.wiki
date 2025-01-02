@@ -8,6 +8,8 @@ This section of the wiki contains guides to help missions makers with the creati
 * [[Testing your mission | Testing your mission]]
 
 # Individual guides
+## Systems
+* [[Repair, Refuel & Rearm|Repair, Refuel & Rearm]]
 ## Objects
 * [[Adjust the loadout of storage inventories (i.e ammoboxes)|Adjust the loadout of storage inventories]]
 * [[Create interactable objects|Create interactable objects]]
@@ -16,7 +18,6 @@ This section of the wiki contains guides to help missions makers with the creati
 ## Characters
 * [[Custom faction creation|Custom faction creation]]
 ### General
-* [[Repair, Refuel & Rearm|Repair, Refuel & Rearm]]
 * [[Setting formations|Setting formations]]
 ### Players
 ### AI
