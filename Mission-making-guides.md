@@ -4,6 +4,9 @@ This section of the wiki contains guides to help missions makers with the creati
 # Making a mission
 * [Creating your first basic mission](https://docs.google.com/document/d/1yRKSkQ0XSYyxI8OqAjnzKEY8OA1gKogqq4VydXl47OY/edit?tab=t.0#heading=h.1ihieny561l9)
 
+# Testing/Debugging
+[[Testing your mission | Testing your mission]]
+
 # Individual guides
 ## Objects
 * [[Adjust the loadout of storage inventories (i.e ammoboxes)|Adjust the loadout of storage inventories]]
