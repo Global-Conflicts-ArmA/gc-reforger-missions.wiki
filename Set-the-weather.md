@@ -13,7 +13,7 @@ This page will detail how to set up weather and time in your mission.
 2. Enter the same time as you have above this menu and one of the weather keys below.
 
 Keys:
-```CLEAR```
-```CLOUDY```
-```OVERCAST```
-```RAINY```
+```Clear```
+```Cloudy```
+```Overcast```
+```Rainy```
