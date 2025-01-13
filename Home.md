@@ -2,6 +2,7 @@
 Welcome to the Globalconflicts.net Wiki. Here you'll find guides, scripts, tips & tricks, all to aid in the creation of making missions for Arma Reforger.
 
 # Guides
+* [[Contribution Guide|Using GitHub Desktop to contribute missions]]
 * [[Mission making guides|Mission making guides]]
 * [[TilW Framework guides|TilW Framework]]
 * [[Official Bohemia Interactive guides|Official Bohemia Interactive guides]]
