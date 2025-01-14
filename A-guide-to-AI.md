@@ -61,3 +61,12 @@ The following table gives a brief description of the most important waypoint pre
 | **AIWaypoint_GetOut** | The group dismounts from the current vehicle |
 
 There are several more waypoints, but most of them are either usually unimportant for mission making or very slight variations of already explained waypoints.
+
+## Activities
+
+While the focus of waypoint BTs is defining state/completion logic or sending **group goal messages**, most parts of actual group behavior are usually defined in corresponding **Activity BTs**.
+
+For example, WP_Heal.bt only sends the initial "heal" **group goal message** and handles completion logic (complete the WP if the entity is no longer injured or has died), whereas ActivityHeal.bt defines how the group should go about healing the given character (choosing a medic, deploying smoke, sending a "heal" **agent goal message** to the medic).
+
+> [!TIP]
+> For this reason, if you want to improve your understanding of what a waypoint does, you should also look at the associated **Activity BT** found in AI/BehaviorTrees/Chimera/Group/.
