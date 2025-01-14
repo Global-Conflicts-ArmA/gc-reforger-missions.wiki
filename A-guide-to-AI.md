@@ -20,16 +20,16 @@ The core purpose of the group is to assign individual tasks (goals) to its membe
 
 ## Waypoints
 
-**Waypoints** are used to explicitly assign objectives to the group.
+**Waypoints** are used to explicitly assign overall objectives to the group.
 
-As indicated before, combat itself is not defined through waypoints, and instead an alternate form of behavior that the AI engages in **over** (meaning while ignoring) waypoints.
+As indicated before, combat itself is not related to waypoints, and instead an alternate form of behavior that the AI engages in **over** (meaning while ignoring) waypoints.
 
-Instead, waypoints define non-combat behavior, like moving to a location, seeking out an enemy with the purpose of destroying him in combat, or establishing a defensive perimeter in preparation of combat.
+Instead, waypoints define non-combat objectives, like moving to a location, seeking out an enemy with the purpose of destroying him in combat, or establishing a defensive perimeter in preparation of combat.
 
 An AI group can only follow one waypoint at a time, remaining ones are waiting in queue until the current one is **completed**.
 
 > [!TIP]
-> Waypoints can be assigned to groups, either in the entity properties (static waypoints) or at runtime (like using the framework instruction). Waypoint prefabs are found under ArmaReforger/Waypoints/Prefabs.
+> Waypoints can be assigned to groups, either in the entity properties (static waypoints) or at runtime (like using the framework instruction). Waypoint prefabs are found under _ArmaReforger/Waypoints/Prefabs/_.
 
 These are the most important shared attributes of all waypoints:
 
@@ -41,7 +41,7 @@ These are the most important shared attributes of all waypoints:
 | **Priority Level** | How important the AI considers executing this waypoint over entering combat |
 | **Class-specific attributes** | Waypoints may have additional attributes based on waypoint type |
 
-If you want to learn what a waypoint does, you would open and inspect the specified AI behavior tree. While a single BT rarely defines all behavior related to execution of a waypoint, it should give you a good general overview.
+If you want to learn how a waypoint works, you would open and inspect the specified AI behavior tree. While a single BT rarely defines all behavior related to execution of a waypoint (see following chapters), it should give you a high level overview.
 
 The following table gives a brief description of the most important waypoint prefabs:
 
@@ -62,11 +62,15 @@ The following table gives a brief description of the most important waypoint pre
 
 There are several more waypoints, but most of them are either usually unimportant for mission making or very slight variations of already explained waypoints.
 
-## Activities
+## Activities and agents
 
 While the focus of waypoint BTs is defining state/completion logic or sending **group goal messages**, most parts of actual group behavior are usually defined in corresponding **Activity BTs**.
 
-For example, WP_Heal.bt only sends the initial "heal" **group goal message** and handles completion logic (complete the WP if the entity is no longer injured or has died), whereas ActivityHeal.bt defines how the group should go about healing the given character (choosing a medic, deploying smoke, sending a "heal" **agent goal message** to the medic).
+For example, WP_Heal.bt just (a) handles completion logic and (b) sends an initial heal **goal message** to the group, which then reacts to the message by starting ActivityHeal.bt.
+
+Only ActivityHeal.bt defines how the group should go about healing the given character. For healing, this involves (a) choosing a medic, (b) deploying smoke and (c) sending a heal **goal message** to the chosen medic agent.
+
+When the chosen medic receives this agent level goal message, it reacts by running the lowest level BT, MedicHeal.bt, which instructs the AI to (a) move to the target, (b) position itself to the injured characters side and (c) finally treat the target.
 
 > [!TIP]
-> For this reason, if you want to improve your understanding of what a waypoint does, you should also look at the associated **Activity BT** found in AI/BehaviorTrees/Chimera/Group/.
+> For this reason, if you want to gain a deeper understanding of what a waypoint does, you should also look at the associated **Activity BT** found in _AI/BehaviorTrees/Chimera/Group/_, and the related **Agent BT** found in _AI/BehaviorTrees/Chimera/Soldier/_.
