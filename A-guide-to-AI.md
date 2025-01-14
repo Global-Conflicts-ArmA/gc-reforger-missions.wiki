@@ -5,22 +5,22 @@ When creating COOP or COTVT missions, it is important to have a decent understan
 This guide aims to give you an elementary understanding of how AI operates, of course while simplifying or leaving out many things.
 
 > [!WARNING]
-> Be advised that as development of the game continues beyond 1.2, some of the things mentioned may change.
+> Be advised that as development of the game continues, some of the things mentioned may change.
 
-## The basics
+## Group vs. agent
 
 It is useful to think about AI on two basic levels - **group** level, and character (**agent**) level.
 
 An AI group consists of multiple spawned characters, usually defined in its character array.
 
-The core purpose of the group is to define a commonly shared goal for all its agents, which then execute individual tasks to accomplish said goal.
+The core purpose of the group is to assign individual tasks (goals) to its member agents, in order to accomplish the groups overall objective.
 
 > [!IMPORTANT]
 > An AI group has three states: **Idle**, **Following orders** (waypoints) and **Autonomous** (combat).
 
 ## Waypoints
 
-**Waypoints** are used to define the general behavior of the group.
+**Waypoints** are used to explicitly assign objectives to the group.
 
 As indicated before, combat itself is not defined through waypoints, and instead an alternate form of behavior that the AI engages in **over** (meaning while ignoring) waypoints.
 
@@ -29,7 +29,7 @@ Instead, waypoints define non-combat behavior, like moving to a location, seekin
 An AI group can only follow one waypoint at a time, remaining ones are waiting in queue until the current one is **completed**.
 
 > [!TIP]
-> Waypoints can be assigned to groups, either by name in the entity properties (static waypoints) or at runtime (like using the framework instruction). Waypoint prefabs are found under ArmaReforger/Waypoints/Prefabs.
+> Waypoints can be assigned to groups, either in the entity properties (static waypoints) or at runtime (like using the framework instruction). Waypoint prefabs are found under ArmaReforger/Waypoints/Prefabs.
 
 These are the most important shared attributes of all waypoints:
 
@@ -50,7 +50,7 @@ The following table gives a brief description of the most important waypoint pre
 | **AIWaypoint_Move** | The group moves into the radius of the waypoint, at running speed |
 | **AIWaypoint_ForcedMove** | Same as move, but with maximum priority to always ignore combat |
 | **AIWaypoint_Patrol**   | Same as move, but at walking speed |
-| **AIWaypoint_Cycle** | The group keeps executing all specified waypoint prefabs in a loop |
+| **AIWaypoint_Cycle** | The group keeps executing all specified waypoints in a loop |
 | **AIWaypoint_Defend** | Agents spread out and take positions within the radius, also manning turrets |
 | **AIWaypoint_Wait** | The group does nothing and waits until the given time has expired |
 | **AIWaypoint_Attack** | The group moves to a hostile group or entity **specified by name** with the purpose of destroying it |
