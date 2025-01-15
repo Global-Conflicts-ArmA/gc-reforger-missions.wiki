@@ -41,7 +41,7 @@ These are the most important shared attributes of all waypoints:
 | **Priority Level** | How important the AI considers executing this waypoint over entering combat |
 | **Class-specific attributes** | Waypoints may have additional attributes based on waypoint type |
 
-If you want to learn how a waypoint works, you would open and inspect the specified AI behavior tree. While a single BT rarely defines all behavior related to following a waypoint (more on that in the following chapter), it should give you a high level overview.
+If you want to learn how a waypoint works, you would open and inspect the specified AI behavior tree. While a single BT rarely defines all behavior related to following a waypoint (more on that in the next chapter), it should give you a high level overview.
 
 The following table gives a brief description of the most important waypoint prefabs:
 
