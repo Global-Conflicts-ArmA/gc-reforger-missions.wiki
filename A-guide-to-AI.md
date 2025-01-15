@@ -70,7 +70,7 @@ For example, WP_Heal.bt just (a) handles completion logic and (b) sends an initi
 
 Only ActivityHeal.bt defines how the group should go about healing the given character. For healing, this involves (a) choosing a medic, (b) deploying smoke and (c) sending a heal **goal message** to the chosen medic agent.
 
-When the chosen medic receives this agent level goal message, it reacts by running the lowest level BT, MedicHeal.bt, which instructs the AI to (a) move to the target, (b) position itself to the injured characters side and (c) finally treat the target.
+When the chosen medic receives this agent level goal message, it reacts by running the lowest level BT (referred to as agent behavior), MedicHeal.bt, which instructs the AI to (a) move to the target, (b) position itself to the injured characters side and (c) finally treat the target.
 
 > [!TIP]
 > For this reason, if you want to gain a deeper understanding of what a waypoint does, you should also look at the associated **Activity BT** found in _AI/BehaviorTrees/Chimera/Group/_, and the related **Agent BT** found in _AI/BehaviorTrees/Chimera/Soldier/_.
