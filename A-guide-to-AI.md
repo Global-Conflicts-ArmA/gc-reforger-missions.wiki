@@ -62,7 +62,7 @@ The following table gives a brief description of the most important waypoint pre
 
 There are several more waypoints, but most of them are either usually unimportant for mission making or very slight variations of already explained waypoints.
 
-## Activities and agents
+## Group activities and agent behaviors
 
 While the focus of waypoint BTs is defining state/completion logic or sending **group goal messages**, most parts of actual group behavior are usually defined in corresponding **Activity BTs**.
 
@@ -75,7 +75,7 @@ When the chosen medic receives this agent level goal message, it reacts by runni
 > [!TIP]
 > For this reason, if you want to gain a deeper understanding of what a waypoint does, you should also look at the associated **Activity BT** found in _AI/BehaviorTrees/Chimera/Group/_, and the related **Agent BT** found in _AI/BehaviorTrees/Chimera/Soldier/_.
 
-To summarize, a waypoint BT commonly defines completion or state logic and sends a goal message to the group, which in turn runs its own BT that may send goal messages to individual agents that then respond by performing related tasks outlined in the corresponding agent BT.
+To summarize, a waypoint BT commonly defines completion or state logic and sends a goal message to the group, which in turn runs its own Activity BT that may send goal messages to individual agents that then respond by performing related tasks outlined in the corresponding agent behavior BT.
 
 > [!IMPORTANT]
 > Of course, such activity and agent BTs are not exclusively triggered by waypoints, but may also be started autonomously - like when a group member is injured during combat.
