@@ -16,7 +16,7 @@ An AI group consists of multiple spawned characters, usually defined in its char
 The core purpose of the group is to assign individual tasks (goals) to its member agents, in order to accomplish the groups overall objective.
 
 > [!IMPORTANT]
-> An AI group has three states (control modes): **Idle**, **Following waypoints** and **Autonomous** (combat).
+> An AI group has three control modes: **Idle**, **Following waypoints** and **Autonomous** (combat).
 
 ## Waypoints
 
