@@ -75,7 +75,7 @@ When the chosen medic receives this agent level goal message, it reacts by runni
 > [!TIP]
 > For this reason, if you want to gain a deeper understanding of what a waypoint does, you should also look at the associated **Activity BT** found in _AI/BehaviorTrees/Chimera/Group/_, and the related **Agent BT** found in _AI/BehaviorTrees/Chimera/Soldier/_.
 
-To summarize, a waypoint BT commonly defines completion or state logic and sends a goal message to the group, which in turn runs its own BT that may send goal messages to individual agents that then respond by performing related tasks.
+To summarize, a waypoint BT commonly defines completion or state logic and sends a goal message to the group, which in turn runs its own BT that may send goal messages to individual agents that then respond by performing related tasks outlined in the corresponding agent BT.
 
 > [!IMPORTANT]
 > Of course, such activity and agent BTs are not exclusively triggered by waypoints, but may also be started autonomously - like when a group member is injured during combat.
