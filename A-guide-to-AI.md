@@ -73,7 +73,7 @@ Only ActivityHeal.bt defines how the group should go about healing the given cha
 When the chosen medic receives this agent level goal message, it reacts by running the lowest level BT (referred to as agent behavior), MedicHeal.bt, which instructs the AI to (a) move to the target, (b) position itself to the injured characters side and (c) finally treat the target.
 
 > [!TIP]
-> For this reason, if you want to gain a deeper understanding of what a waypoint does, you should also look at the associated **Group Activity** BT found in _AI/BehaviorTrees/Chimera/Group/_, and the related **Agent Behavior** BT found in _AI/BehaviorTrees/Chimera/Soldier/_.
+> For this reason, if you want to gain a deeper understanding of what a waypoint does, you should also look at the associated **Group Activity BT** found in _AI/BehaviorTrees/Chimera/Group/_, and the related **Agent Behavior BT** found in _AI/BehaviorTrees/Chimera/Soldier/_.
 
 To summarize, a waypoint BT commonly defines completion or state logic and sends a goal message to the group, which in turn runs its own Activity BT that may send goal messages to individual agents that then respond by performing related tasks outlined in the corresponding agent behavior BT.
 
