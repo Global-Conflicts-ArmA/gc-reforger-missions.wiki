@@ -30,7 +30,7 @@ Choose that you want to contribute to the parent project.
 
 ![Screenshot 2025-01-12 092930](https://github.com/user-attachments/assets/4c9c35f9-b73e-4be2-94e5-8bfdf50dc452)
 
-You have now downloaded your copy of the repository. To find where this is on your machine, click Repository -> Show in Explorer to open the folder in your windows explorer.
+You have now downloaded your copy of the repository. To find where this is on your machine, click Repository -> Show in Explorer to open the folder in your windows explorer. Make sure it not not in a OneDrive folder.
 
 Next, open the ArmA Reforger Tools.
 
