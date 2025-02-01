@@ -10,3 +10,7 @@ Welcome to the Globalconflicts.net Wiki. Here you'll find guides, scripts, tips 
 
 While some of the mission making guides describe how to create your own mod for a mission, this method will not be supported in the future.
 Please refer to the contribution guide instead.
+
+# Info Board
+* The CDF faction got removed from the Tactical Flava mod. We are temporarily keeping it by forcing an old version on the server, but eventually this will change. For this reason, it is currently not recommended to use the CDF faction for new missions.
+* Terrains depending on Arma Terrain Core (Anizay, Mogadishu, Kunar) are currently not dependencies of GC Core due to an issue with the mod ID, but can still be used for mission making. If you want to do this, just use the "open with" option when opening the GC Missions project.
