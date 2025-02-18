@@ -48,7 +48,9 @@ The commit now exists on your local git. To push it to your GitHub repository, s
 
 In the GitHub website, visit your fork of the missions repository. You should see that your branch is 1 commit ahead of the main repo. Under this notification, click contribute -> Open pull request.
 
-Add a title with your mission name, and put any information that we need to know in the description to review your mission. Click create pull request, and then your part is done - we'll merge and release your mission when it's good to go. We may leave comments on the pull request itself, but if you don't pay attention to this we'll just ping you in discord.
+Add a title with your mission name, and put any information that we need to know in the description to review your mission. Click create pull request, and then your part is done - we'll merge and release your mission when it's good to go.
+
+We may leave comments on the pull request itself to request changes, but if you don't pay attention to this we'll just ping you in discord eventually. Reviewers may also sometimes make their own adjustments to the PR, in this case make sure to fetch + pull in GitHub Desktop before making additional changes.
 
 ## Later: keeping your branch up to date
 
