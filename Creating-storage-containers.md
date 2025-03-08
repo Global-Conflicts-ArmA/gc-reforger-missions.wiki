@@ -26,4 +26,10 @@ Vehicles usually already have the components set up, so you only need to add mul
 
 If you want to give players unlimited access to selection of items, or free choice capped only by a shared "supplies" amount, you would use an Arsenal.
 
-Arsenals are found in ArmaReforger/Prefabs/Props/Military/Arsenal/.
+1. Drag in an arsenal prefab, they are found in ArmaReforger/Prefabs/Props/Military/Arsenal/. You can choose of several box variants which already come preconfigured to only have certain item types.
+2. Go into the SCR_ArsenalComponent and set Arsenal Save Type to SAVING_DISABLED. This is because saving loadouts in RL missions can crash the server In there, you can also further adjust which item types can be taken.
+
+Most arsenals will not have supplies by default, which means you can only take free items. There are two approaches to resolve this:
+
+1. To give unlimited access to included items, you can disable the SCR_ResourceComponent.
+2. To restrict the amount of items which can be taken, go into the SCR_ResourceComponent, click the + next to Containers and select SCR_ResourceContainer. You can now configure resource rights, current resources, max resources, and even set up things like gradual resource gain if required. Each item has a supply cost (defined elsewhere), taking items will deplete supplies.
