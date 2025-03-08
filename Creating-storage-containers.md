@@ -1,6 +1,3 @@
-# Description
-This page explains how to add a crate with certain contents.
-
 ## Limited number of items
 
 ### Crate
