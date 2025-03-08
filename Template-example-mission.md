@@ -12,3 +12,5 @@ It contains:
 
 [CLICK HERE TO DOWNLOAD MISSION TEMPLATE](https://content.globalconflicts.net/MissionTemplates/MissionTemplate.rar)
 
+[Click here for a guide on how to make a mission](https://docs.google.com/document/d/1yRKSkQ0XSYyxI8OqAjnzKEY8OA1gKogqq4VydXl47OY/edit?tab=t.0#heading=h.1ihieny561l9)
+
