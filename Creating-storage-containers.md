@@ -7,7 +7,7 @@ This page explains how to add a crate with certain contents.
 
 1. Go to ArmaReforger/Prefabs/Props/Military/AmmoBoxes/{SOME_FACTION}/ and drag in one of these crates.
 > [!WARNING]
-> It is recommended to not use an arsenal crate in this case, because these have additional functionality that can cause replication issues when disabled incorrectly.
+> Do not use an arsenal crate in this case, because these have additional functionality that can cause replication issues when disabled incorrectly.
 >
 > Only use arsenals when you want to give players unlimited access to a selection of items.
 2. Go to its object properties, in the top you will see components, some are disabled by default. Enable SCR_SoundDataComponent, RplComponent, ActionsManagerComponent and SCR_UniversalInventoryStorageComponent.
@@ -24,12 +24,19 @@ Vehicles usually already have the components set up, so you only need to add mul
 
 ## Unlimited number of items
 
-If you want to give players unlimited access to selection of items, or free choice capped only by a shared "supplies" amount, you would use an Arsenal.
+If you want to give players unlimited access to selection of items, or free choice capped only by a shared "supplies" amount, you would use an **Arsenal**.
 
 1. Drag in an arsenal prefab, they are found in ArmaReforger/Prefabs/Props/Military/Arsenal/. You can choose of several box variants which already come preconfigured to only have certain item types.
-2. Go into the SCR_ArsenalComponent and set Arsenal Save Type to SAVING_DISABLED. This is because saving loadouts in RL missions can crash the server In there, you can also further adjust which item types can be taken.
+2. If required, you can further adjust which item types can be taken in its SCR_ArsenalComponent.
 
-Most arsenals will not have supplies by default, which means you can only take free items. There are two approaches to resolve this:
+Most arsenals will not have supplies by default, which means you can only take free items. There are two approaches to this:
 
-1. To give unlimited access to included items, you can disable the SCR_ResourceComponent.
-2. To restrict the amount of items which can be taken, go into the SCR_ResourceComponent, click the + next to Containers and select SCR_ResourceContainer. You can now configure resource rights, current resources, max resources, and even set up things like gradual resource gain if required. Each item has a supply cost (defined elsewhere), taking items will deplete supplies.
+Just give unlimited access to the included items - to do this, disable the arsenals SCR_ResourceComponent.
+
+Alternatively, to restrict the amount of items which can be taken by a shared "supplies" resource, do this:
+1. Go into the SCR_ResourceComponent, click the + next to Containers and select SCR_ResourceContainer.
+2. In there, set "Resource Rights" to ALL or FACTION - this defines who can take things from the arsenal.
+3. Set "Resource Value Current" and "Resource Value Max" to define how many supplies are available from the start.
+4. Optionally, you can even configure gain/decay if you want supplies to slowly regenerate or decrease.
+
+Supply cost of items is defined in the games arsenal configs. If required, you could duplicate/inherit one, make adjustments and select it for this specific arsenal - but it's easiest to just leave things as they are.
