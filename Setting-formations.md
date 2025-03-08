@@ -1,5 +1,5 @@
 # Description
-This page will detail how to turn set formations across both AI and players, including keys for each formation.
+This page will detail how to set formations across both AI and players, including keys for each formation.
 
 ## Set formation
 1. Click on a group prefab
