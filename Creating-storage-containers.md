@@ -16,7 +16,7 @@ This page explains how to add a crate with certain contents.
 5. In the new menu that appears, half way down you'll see "Prefab" with a field that says none and three little dots to the right. Click these dots and locate the item prefab you want to add. For example, if you wanted an RGD5 hand-grenade, you would select ArmaReforger/Prefabs/Weapons/Grenades/Grenade_RGD5.et.
 6. Adjust the quantity of the item by editing the "Num slots" attribute in the bottom of the inventoty slot entry.
 
-![image](https://github.com/user-attachments/assets/ab841d10-6dff-4aaa-b0fe-7aef9843f125)
+![image](https://github.com/user-attachments/assets/43a35e67-d6b7-4f08-b26a-bc494d3cd539)
 
 ### Vehicle
 
