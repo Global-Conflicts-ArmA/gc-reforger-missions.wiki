@@ -6,7 +6,7 @@
 > [!WARNING]
 > Do not use an arsenal crate in this case, because these have additional functionality that can cause replication issues when disabled incorrectly.
 >
-> Only use arsenals when you want to give players unlimited access to a selection of items.
+> Only use arsenals when you want to give players unlimited access to a certain category of items.
 2. Go to its object properties, in the top you will see components, some are disabled by default. Enable SCR_SoundDataComponent, RplComponent, ActionsManagerComponent and SCR_UniversalInventoryStorageComponent.
 3. Go into the SCR_UniversalInventoryStorageComponent, and click the + symbol next to "Multi Slots".
 4. Click "set class" and choose "InventoryStorageSlot", give the entry some name such as item1.
