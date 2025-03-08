@@ -10,5 +10,5 @@ It contains:
 * Three teams, two playable, one AI INDFOR faction friendly towards OPFOR.
 
 
-[CLICK HERE TO DOWNLOAD MISSION TEMPLATE](https://content.globalconflicts.net/Loadouts/USA2022StrykerPlatoon.sqf)
+[CLICK HERE TO DOWNLOAD MISSION TEMPLATE](https://content.globalconflicts.net/MissionTemplates/MissionTemplate.rar)
 
