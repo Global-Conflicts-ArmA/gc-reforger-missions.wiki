@@ -79,3 +79,5 @@ To summarize, a waypoint BT commonly defines completion or state logic and sends
 
 > [!IMPORTANT]
 > Of course, such activity and agent BTs are not exclusively triggered by waypoints, but may also be started autonomously - like when a group member is injured during combat.
+
+**Authors:** Til
