@@ -11,7 +11,7 @@ This page will detail how to turn a regular prop into an interactable item such 
 3. Click Set Class next to "Position" and select ```PointInfo``` - You can adjust the position of where the interaction will appear on the object, how close/far you have to be to interact, and so on.
 4. Close the Action Context menu and click the + symbol on the Additional Actions field and search for ```SCR_OpenStorageAction```
 5. Click the + symbol on the Parent Context List field and then choose ```default``` from the drop down menu
-6. Click set class on the UI info field and choose ``UIInfo```
+6. Click set class on the UI info field and choose ```UIInfo```
 7. In the name field, enter ```#AR-Inventory_OpenArsenalStorage``` to allow users to open the box by pressing F on it or from the area proximity screen when you open your inventory, or ```#AR-Inventory_OpenStorage``` if you want people to only be able to open it from the area proximity screen.
 
 ![guidexample1](https://github.com/user-attachments/assets/d87c7ccd-4080-46a5-bf50-f646fb84154e)
