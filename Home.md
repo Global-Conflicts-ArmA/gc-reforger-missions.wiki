@@ -12,5 +12,5 @@ While some of the mission making guides describe how to create your own mod for 
 Please refer to the contribution guide instead.
 
 # Info Board
-* The CDF faction (and all vehicles except from the GAZ) got removed from the Tactical Flava mod. We are temporarily keeping it by forcing an old version on the server, but this will change soon - do not use this content from the TF mod. GC Units recently received a modern-day CDF faction, you can use that instead.
-* [Kunar Province - Afghanistan](https://reforger.armaplatform.com/workshop/5C9691EA7FD7A79F-KunarProvince-Afghanistan) is not currently a dependency of **GC Core** due to an issue with the mod ID, but can still be used for mission making. If you want to do this, just use the "open with" option when opening the GC Missions project.
+* Vehicle locking using the SCR_BaseLockComponent does not currently work in MP.
+* [Kunar Province - Afghanistan](https://reforger.armaplatform.com/workshop/5C9691EA7FD7A79F-KunarProvince-Afghanistan) is not currently a dependency of **GC Core** due to an issue with the mod ID. It can technically still be used, but we may remove it completely since it is no longer being maintained.
