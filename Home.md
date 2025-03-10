@@ -13,4 +13,4 @@ Please refer to the contribution guide instead.
 
 # Info Board
 * Vehicle locking using the SCR_BaseLockComponent does not currently work in MP.
-* [Kunar Province - Afghanistan](https://reforger.armaplatform.com/workshop/5C9691EA7FD7A79F-KunarProvince-Afghanistan) is not currently a dependency of **GC Core** due to an issue with the mod ID. It can technically still be used, but we may remove it completely since it is no longer being maintained.
+* 'Kunar Province - Afghanistan' will no longer be available going forward, mostly since it is no longer maintained by the author.
