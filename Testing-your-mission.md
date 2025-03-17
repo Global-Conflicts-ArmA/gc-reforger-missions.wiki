@@ -3,7 +3,7 @@ Before releasing your mission, it's the responsibility of the mission maker to h
 This page will contain various information on how to achieve this and what to check along the way.
 
 ## The Basics
-* You **MUST** install the "Arma Reforger Server" tool from Steam. It can be found by searching your library, not the store page.
+* You must install the "Arma Reforger Server" tool from Steam if you wish to test on a dedicated server. It can be found by searching your library, not the store page.
 * There are two different types of servers:<br/>
 A listening server will produce different and/or similar results to a dedicated server visa versa. As a result, a full test **must** be conducted on a dedicated server.
   * **Listening:** A Player-Hosted Server, also known as Listen Server, is a server hosting a local player. Such server is started from within the game/tools and runs within this process.
