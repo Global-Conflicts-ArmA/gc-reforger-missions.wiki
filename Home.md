@@ -11,6 +11,7 @@ Welcome to the Globalconflicts.net Wiki. Here you'll find guides, scripts, tips 
 While some of the mission making guides describe how to create your own mod for a mission, this method will not be supported in the future.
 Please refer to the contribution guide instead.
 
-# Info Board
+# Info Board 
+As of: 17/03/25
 * Vehicle locking using the SCR_BaseLockComponent does not currently work in MP.
 * 'Kunar Province - Afghanistan' will no longer be available going forward, mostly since it is no longer maintained by the author.
