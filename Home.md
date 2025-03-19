@@ -12,6 +12,6 @@ While some of the mission making guides describe how to create your own mod for 
 Please refer to the contribution guide instead.
 
 # Info Board 
-As of: 17/03/25
+* If you use the Igla from WCS armaments, putting it directly into a loadout may result in per frame error spam. For now, consider putting it into a box instead.
 * Vehicle locking using the SCR_BaseLockComponent does not currently work in MP.
 * 'Kunar Province - Afghanistan' will no longer be available going forward, mostly since it is no longer maintained by the author.
