@@ -16,6 +16,7 @@ This section of the wiki contains guides to help missions makers with the creati
 * [[Create interactable objects|Create interactable objects]]
 ## Environmental
 * [[Set the weather|Set the weather]]
+* [[Remove terrain objects (Zone Entity Deleter)|Remove terrain objects (Zone Entity Deleter)]]
 ## Characters
 * [[Custom faction creation|Custom faction creation]]
 ### General
