@@ -18,4 +18,4 @@ Please refer to the contribution guide instead.
 
 ## Approved for MM (but not yet added to GC Core):
 * [Bad Orb](https://reforger.armaplatform.com/workshop/64A51967EC407267-BadOrb5.0), Germany terrain by Aphex
-* WCS_AH-64D
+* [WCS_AH-64D](https://reforger.armaplatform.com/workshop/6303360DA719E832-WCS_AH-64D)
