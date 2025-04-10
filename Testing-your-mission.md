@@ -21,7 +21,7 @@ So if you need yourself and 3 other clients to test something, you'd create thre
 3. Click the + button and add a peer profile (For each extra peer you want, click + and add a new profile).
 4. Reference and copy this picture up until the Params field
 ![peertool](https://github.com/user-attachments/assets/fa5f01f6-3e88-4e67-8077-583389d1969b)
-5. Copy the following line `-addonsDir "C:\Users\TheLocalPub\Documents\My games\ArmaReforgerWorkbench\addons,C:\Users\TheLocalPub\Documents\My games\ArmaReforger\addons\"`<br/>
+5. Copy the following line `-addonsDir "C:\Users\TheLocalPub\Documents\My games\ArmaReforgerWorkbench\addons,C:\Users\TheLocalPub\Documents\My games\ArmaReforger\addons"`<br/>
 You'll see in the above line there are two directory paths. Between each path is a comma ```,``` remember to keep this as it separates the two paths.
 
 ## Testing my mission
@@ -53,7 +53,7 @@ To run a dedicated server, go to the top tool bar, plugins>Dedicated server tool
 6. Reference and copy this picture up until the Params field
 ![dedicatedtool](https://github.com/user-attachments/assets/c4ce4418-09c6-4cdc-b1a3-303188838529)
 7. In the peer executable put the Arma Reforger game executable. Go to your Reforger game directory and select the ArmaReforgerSteamDiag.exe, typically found in`\steamapps\common\Arma Reforger\ArmaReforgerSteamDiag.exe`
-8. In both params fields Copy the following line `-addonsDir "C:\Users\TheLocalPub\Documents\My games\ArmaReforgerWorkbench\addons,C:\Users\TheLocalPub\Documents\My games\ArmaReforger\addons\"`<br/>
+8. In both params fields Copy the following line `-addonsDir "C:\Users\TheLocalPub\Documents\My games\ArmaReforgerWorkbench\addons,C:\Users\TheLocalPub\Documents\My games\ArmaReforger\addons"`<br/>
 You'll see in the above line there are two directory paths. Between each path is a comma ```,``` remember to keep this as it separates the two paths.
 
 ## Checklist
