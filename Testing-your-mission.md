@@ -22,7 +22,7 @@ So if you need yourself and 3 other clients to test something, you'd create thre
 4. Reference and copy this picture up until the Params field
 ![peertool](https://github.com/user-attachments/assets/fa5f01f6-3e88-4e67-8077-583389d1969b)
 5. Copy the following line `-addonsDir "C:\Users\TheLocalPub\Documents\My games\ArmaReforgerWorkbench\addons,C:\Users\TheLocalPub\Documents\My games\ArmaReforger\addons"`<br/>
-You'll see in the above line there are two directory paths. Between each path is a comma ```,``` remember to keep this as it separates the two paths.
+You'll see in the above line there are two directory paths. Between each path is a comma ```,``` remember to keep this as it separates the two paths. The first directory should be the location of the addons you are working on, typically either in ArmaReforgerWorkbench\addons or ArmaReforgerWorkbench\projects. The second directory should be the location of your normal Reforger mods directory.
 
 ## Testing my mission
 For the most part when it comes to testing, a listening server will do the trick in alot of instances, but you will always be required to do at least one full test on a dedicated server for all intents and purposes.
@@ -54,7 +54,7 @@ To run a dedicated server, go to the top tool bar, plugins>Dedicated server tool
 ![dedicatedtool](https://github.com/user-attachments/assets/c4ce4418-09c6-4cdc-b1a3-303188838529)
 7. In the peer executable put the Arma Reforger game executable. Go to your Reforger game directory and select the ArmaReforgerSteamDiag.exe, typically found in`\steamapps\common\Arma Reforger\ArmaReforgerSteamDiag.exe`
 8. In both params fields Copy the following line `-addonsDir "C:\Users\TheLocalPub\Documents\My games\ArmaReforgerWorkbench\addons,C:\Users\TheLocalPub\Documents\My games\ArmaReforger\addons"`<br/>
-You'll see in the above line there are two directory paths. Between each path is a comma ```,``` remember to keep this as it separates the two paths.
+You'll see in the above line there are two directory paths. Between each path is a comma ```,``` remember to keep this as it separates the two paths. The first directory should be the location of the addons you are working on, typically either in ArmaReforgerWorkbench\addons or ArmaReforgerWorkbench\projects. The second directory should be the location of your normal Reforger mods directory.
 
 ## Checklist
 * **Mission concept:** Have you reviewed your own concept and scrutinised it? (Is this player count appropriate for the scale, complexity, and scope of the mission, does it make logical sense, have I balanced the mission to be realistic but also fun, will the concept stand up to others securitization)
