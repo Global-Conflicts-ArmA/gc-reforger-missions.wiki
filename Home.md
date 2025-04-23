@@ -9,9 +9,6 @@ Welcome to the Globalconflicts.net Wiki. Here you'll find guides, scripts, tips 
 * [[TilW Framework]]
 * [[Official Bohemia Interactive guides]]
 
-While some of the mission making guides describe how to create your own mod for a mission, this method will not be supported in the future.
-Please refer to the contribution guide instead.
-
 ## Specific guides
 * [[Creating storage containers]]
 * [[Repair, Refuel & Rearm]]
