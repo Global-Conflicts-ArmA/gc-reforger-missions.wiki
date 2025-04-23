@@ -6,7 +6,7 @@ Welcome to the Globalconflicts.net Wiki. Here you'll find guides, scripts, tips 
 ## Getting started
 * [[Contribution Guide|Using GitHub Desktop to contribute missions]]
 * [[Mission making guides]]
-* [[TilW Framework guides]]
+* [[TilW Framework]]
 * [[Official Bohemia Interactive guides]]
 
 While some of the mission making guides describe how to create your own mod for a mission, this method will not be supported in the future.
