@@ -4,16 +4,17 @@ Welcome to the Globalconflicts.net Wiki. Here you'll find guides, scripts, tips 
 # Guides
 
 ## Getting started
-* [[Contribution Guide|Using GitHub Desktop to contribute missions]]
-* [[Mission making guides]]
-* [[TilW Framework]]
-* [[Official Bohemia Interactive guides]]
+* [[Contribution Guide]] - How to set up tools & repository, required before you can start mission making
+* [[Mission Making Guide|https://docs.google.com/document/d/1yRKSkQ0XSYyxI8OqAjnzKEY8OA1gKogqq4VydXl47OY]] - How to make your first mission
+* [[TilW Framework]] - Creating mission logic
+* [[Official Bohemia Interactive guides]] - General modding information
 
 ## Specific guides
-* [[Creating storage containers]]
-* [[Repair, Refuel & Rearm]]
-* [[Weather-configuration]]
-* [[Unit guidelines]]
+* [[Creating storage containers]] - How to put items into inventories
+* [[Repair, Refuel & Rearm]] - Setting up rearmament points
+* [[Weather-configuration]] - Setting the weather in your mission
+* [[Unit guidelines]] - Requirements for GC Units contributions
+* [[A guide to AI]] - Helps you understand how the Reforger AI works
 
 # Info Board
 * If you use the Igla from WCS armaments, putting it directly into a loadout may result in per frame error spam. For now, consider putting it into a box instead.
