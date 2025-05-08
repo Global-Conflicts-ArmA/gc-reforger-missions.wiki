@@ -82,6 +82,6 @@ To summarize, a waypoint BT commonly defines completion or state logic and sends
 
 ## Additional notes
 
-- AUTONOMOUS (combat movement) mode only defines group level combat movement, not soldier level combat. For example, AI groups assigned to defend waypoints will remain in FOLLOWING_WAYPOINT mode (to control its agents positions) when attacked, with soldiers engaging in combat individually. Rather, AUTONOMOUS mode is about planning a "freely" fighting groups movement.
+- AUTONOMOUS (combat movement) mode only defines group level combat movement, not soldier level combat. For example, AI groups assigned to defend waypoints will remain in FOLLOWING_WAYPOINT mode (to control its agents positions) when attacked, with soldiers engaging in combat individually. Rather, AUTONOMOUS mode is about planning a freely fighting groups movement, meaning one that abandoned its waypoint or was previously idle.
 
 **Authors:** Til
