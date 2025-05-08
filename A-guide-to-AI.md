@@ -16,13 +16,13 @@ An AI group consists of multiple spawned characters, usually defined in its char
 The core purpose of the group is to assign individual tasks (goals) to its member agents, in order to accomplish the groups overall objective.
 
 > [!IMPORTANT]
-> An AI group has three control modes: **Idle**, **Following waypoints** and **Autonomous** (combat).
+> An AI group has three control modes: **Idle**, **Following waypoints** and **Autonomous** (combat movement).
 
 ## Waypoints
 
 **Waypoints** are used to explicitly assign overall objectives to the group.
 
-As indicated before, combat itself is not related to waypoints, and instead an alternate form of behavior that the AI engages in **over** (meaning while ignoring) waypoints.
+As indicated before, group combat itself is not related to waypoints, and instead an alternate form of behavior that the AI engages in **over** (meaning while ignoring) waypoints.
 
 Instead, waypoints define non-combat objectives, like moving to a location, seeking out an enemy with the purpose of destroying him in combat, or establishing a defensive perimeter in preparation of combat.
 
@@ -79,5 +79,9 @@ To summarize, a waypoint BT commonly defines completion or state logic and sends
 
 > [!IMPORTANT]
 > Of course, such activity and agent BTs are not exclusively triggered by waypoints, but may also be started autonomously - like when a group member is injured during combat.
+
+## Additional notes
+
+- While it is correct that an AI group can either in IDLE, FOLLOWING_WAYPOINT or AUTONOMOUS (combat movement) mode, that does not mean that its members cannot engage in soldier level combat without the group being in AUTONOMOUS mode. For example, AI groups assigned to defend waypoints will remain in FOLLOWING_WAYPOINT mode (to control its agents positions) even when attacked, with soldiers engaging in combat individually. AUTONOMOUS mode does not define all combat, it's a mode through which a free group plans its combat movement.
 
 **Authors:** Til
