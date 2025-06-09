@@ -1,5 +1,5 @@
 # Introduction
-Welcome to the Globalconflicts.net Wiki. Here you'll find guides, scripts, tips & tricks, all to aid in the creation of making missions for Arma Reforger.
+The GC Missions Wiki contains information relevant to mission making and other creative activities supporting our Arma Reforger sessions.
 
 # Guides
 
@@ -13,6 +13,7 @@ Welcome to the Globalconflicts.net Wiki. Here you'll find guides, scripts, tips 
 * [[Creating storage containers]] - How to put items into inventories
 * [[Repair, Refuel & Rearm]] - Setting up rearmament points
 * [[Weather-configuration]] - Setting the weather in your mission
+* [[Mission guidelines]] - Requirements for GC Missions contributions
 * [[Unit guidelines]] - Requirements for GC Units contributions
 * [[A guide to AI]] - Helps you understand how the Reforger AI works
 
