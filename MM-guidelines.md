@@ -1,6 +1,18 @@
 This page contains some guidelines relating to mission making, it is not a complete list.
 
-### Images
+## Folder structure
+
+- World file structure convention: GlobalConflictsMissions/worlds/AuthorName/MissionName/MissionName.ent
+- Custom prefabs which are only meant to be used by this particular mission should be saved in worlds/AuthorName/MissionName/Prefabs/prefab.et, so together with the world. Prefabs useful to everyone should usually be contributed to GC Units.
+- World naming convention: Mission world names do not include spaces, type or player count, also keep them in PascalCase like e. g. "RoutePierre".
+Header naming convention: The name of the mission header config file matches the name of the world file, but the mission name specified in the header follows the "TYPE (MIN-MAX) MissionName" format, so for example "COOP (5-13) Gull Bay Guns". Only that last part is mandatory, file names are a recommendation.
+
+## Content
+
+- Mission authors should never create overrides, whether to scripts or to prefabs, since they affect everything on the server.
+- When changing existing content that was not created by you (often welcomed), please discuss it with the original author.
+
+## Images
 
 When adding new images (such as preview images for mission headers), you should consider the following:
 - Do not do this unnecessarily. It is okay if you add a special preview image for a special mission, or add one that you will use many times, but **you should not add images with every new mission** as they consume a lot of space, which increases upload duration.
