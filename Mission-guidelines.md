@@ -23,3 +23,10 @@ When adding new images (such as preview images for mission headers), you should 
 - Make sure to **reimport the image in "To sRGB" colorspace.** This is possible in the import settings on the right, and ensures the image is displayed in the correct colorspace ingame - otherwise, its colors will look off (e. g. unnaturally bright).
 - To give a rough order of magnitude, preview images (jpg + edds combined) should usually **not be much larger than a couple hundred KB**.
 - If the image is **commonly useful**, like for example for all missions using a certain faction, consider adding it to the public GlobalConflictsMissions/UI/Textures/MissionLoadingScreens/ folder instead.
+
+## Briefing
+
+Briefings should include the following information (this is not a complete list, obviously):
+- Overview description that is visible before slotting and summarizes what the mission is about, if that is not obvious
+- Briefing, visible in the briefing phase - e. g. five paragraph order, but following this format is not mandatory
+- The mission notes should contain a summary of end conditions, setup timer duration and other relevant information
