@@ -31,4 +31,5 @@ List of former causes:
 ## Replication Stalled
 
 This kick does not usually happen in a local testing environment, but when playing on the server.
+
 It kicks individual (usually not all) players and can e. g. be caused by very brief server freezes (e. g. if a lot of stuff was spawned at once, though framework and vanilla features attempt to somewhat mitigate this).
