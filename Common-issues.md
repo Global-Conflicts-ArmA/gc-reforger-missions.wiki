@@ -1,6 +1,6 @@
 This page lists some common issues with missions.
 
-### JIP Error
+## JIP Error
 
 JIP errors happen when clients initially join the server or load into a world, kicking any players that attempt to join.
 
@@ -17,7 +17,7 @@ List of former causes:
 - Placing entities as child entities of turrets
 - With Reforger 1.3, BI introduced an issue that can seemingly randomly cause JIP errors when loading missions without restarting the server
 
-### Replication System Failure
+## Replication System Failure
 
 Replication System Failure can be caused by numerous things, including entity misconfiguration.
 
@@ -27,3 +27,8 @@ For this reason, they cannot relilably be detected found simply by a loading the
 
 List of former causes:
 - Having a second RHS_GroupMaterialController on a vehicle despite there already being one
+
+## Replication Stalled
+
+This kick does not usually happen in a local testing environment, but when playing on the server.
+It kicks individual (usually not all) players and can e. g. be caused by very brief server freezes (e. g. if a lot of stuff was spawned at once, though framework and vanilla features attempt to somewhat mitigate this).
