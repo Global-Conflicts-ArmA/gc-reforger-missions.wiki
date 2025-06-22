@@ -44,7 +44,7 @@ This is almost always caused by mod corruption:
 
 If only individual players cannot join, it is clientside corruption. If nobody can join, it is server side corruption.
 
-Either way, the only solution is to delete and redownload corrupted mods, which are usually among the most recently updated ones.
+Either way, the only solution is to delete and redownload the corrupted mods, which are usually among the most recently updated ones.
 
 ## Failed to download
 
