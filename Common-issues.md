@@ -1,4 +1,4 @@
-This page lists some common issues with missions.
+This page lists some common errors and other issues, either with missions or the server.
 
 ## JIP Error
 
@@ -33,3 +33,19 @@ List of former causes:
 This kick does not usually happen in a local testing environment, but when playing on the server.
 
 It kicks individual (usually not all) players and can e. g. be caused by very brief server freezes (e. g. if a lot of stuff was spawned at once, though framework and vanilla features attempt to somewhat mitigate this).
+
+## Script Mismatch
+
+This error is not related to individual missions, but instead addon corruption. It occurs when a player tries to joins the server with addon data different from the servers addon data.
+
+This is almost always caused by mod corruption:
+- To clients, it sometimes happens "randomly" when updating mods.
+- To the server, it usually happens if the server is started without stopping, and attempts to update mods while another instance is still running.
+
+If only individual players cannot join, it is clientside corruption. If nobody can join, it is server side corruption.
+
+Either way, the only solution is to delete and redownload corrupted mods, which are usually among the most recently updated ones.
+
+## Failed to download
+
+This error can prevent players from updating (or sometimes downloading) individual mods. If it persists despite retrying, the solution is usually to go into the Workshop (or mod download folder), delete the mod in question and fully redownload it.
