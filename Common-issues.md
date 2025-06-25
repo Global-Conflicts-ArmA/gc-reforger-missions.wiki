@@ -2,11 +2,13 @@ This page lists some common errors and other issues, either with missions or the
 
 ## JIP Error
 
-JIP errors happen when clients initially join the server or load into a world, kicking any players that attempt to join.
-
-They have multiple causes, but are often related to wrong entity configuration.
+A JIP error happens when a clients initially joins the server or load into a world, instantly kicking them from the game. It almost always affects all players.
 
 If you can load into a mission as the client, the mission does not have a JIP error.
+
+Their technical definition is that the initial state of a replicated item (as loaded from a world layer) on the client does not match the initial state the item had on the server. This definition is not usually very helpful for tracking down the issue.
+
+Often, the issue is caused by misconfiguration of an entity with an RplComponent.
 
 The "brute force" method to track down JIP errors is to delete parts of your entities and retry until it starts working.
 
@@ -16,6 +18,7 @@ List of former causes:
 - Some vehicles used to cause JIP errors when placed in the world, likely due to misconfiguration
 - Placing entities as child entities of turrets
 - With Reforger 1.3, BI introduced an issue that can seemingly randomly cause JIP errors when loading missions without restarting the server
+- There are rare instances of JIP errors affecting only invidiual clients, this can be related to mod corruption. For example, it happened to me with with anything involving Takistan until I redownloaded the mod.
 
 ## Replication System Failure
 
