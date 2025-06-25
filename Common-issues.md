@@ -26,7 +26,7 @@ Replication System Failure can be caused by numerous things, including entity mi
 
 They do not always happen straight away, and only kick players once they enter the replication bubble of the related entity - which usually means getting within a couple kilometers of it.
 
-For this reason, they cannot relilably be detected found simply by a loading the mission in MP, you at least have to go ingame as the client and get within a 2-3 kilometers of possibly misconfigured entities.
+For this reason, they cannot relilably be detected simply by a loading the mission in MP, you also have to go ingame as the client and get within a 2-3 kilometers of possibly misconfigured entities.
 
 List of former causes:
 - Having a second RHS_GroupMaterialController on a vehicle despite there already being one
