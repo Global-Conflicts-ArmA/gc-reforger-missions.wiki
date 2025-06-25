@@ -18,7 +18,7 @@ List of former causes:
 - Some vehicles used to cause JIP errors when placed in the world, likely due to misconfiguration
 - Placing entities as child entities of turrets
 - With Reforger 1.3, BI introduced an issue that can seemingly randomly cause JIP errors when loading missions without restarting the server
-- There are rare instances of JIP errors affecting only individiual clients, this can be related to mod corruption. For example, it happened to me with with anything involving Takistan until I redownloaded the mod.
+- There are rare instances of JIP errors affecting only individual clients, this can be related to mod corruption. For example, it happened to me with with anything involving Takistan until I redownloaded the mod.
 
 ## Replication System Failure
 
