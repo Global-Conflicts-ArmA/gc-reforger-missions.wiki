@@ -2,7 +2,7 @@
 
 ### Crate
 
-1. Go to ArmaReforger/Prefabs/Props/Military/AmmoBoxes/{SOME_FACTION}/ and drag in one of these crates.
+1. Go to ArmaReforger/PrefabsEditable/Auto/Props/Military/AmmoBoxes/{SOME_FACTION}/ and drag in one of these crates.
 > [!WARNING]
 > Do not use an arsenal crate in this case, because these have additional functionality that can cause replication issues when disabled incorrectly.
 >
