@@ -55,3 +55,33 @@ If you want to learn more:
 When creating combined arms missions, consider what unit the vehicles would come from.
 
 Consider the example of a motorized rifle company being supported by a tank platoon. The companies vehicles might be numbered 3210-3219. The tank platoon would probably come from the regiments tank battalion, so: 3 since it's the same regiment, 4 for regiments tank battalion, 1 2 or 3 for an arbitrary company and 1+2+3, 4+5+6 or 7+8+9 for the tanks.
+
+## Group Callsigns
+
+We usually also use these numbers as callsigns for player groups. Note that this only applies to factions with Soviet-style callsigns.
+
+To configure them, go into the groups PS_GroupCallsignAssigner component (or add one if the group does not have it).
+
+In there, you can set a Company, Platoon and Squad callsign index. In the case of Soviet-style callsign confiigs, these do not directly translate to the vehicle numbers or actual platoons though.
+
+Instead, the Squad index sets the element in the company:
+
+| Squad Index  | Callsign Part | Meaning |
+| ------------- | ------------- | ----- |
+| 0  |  0 |  Coy HQ |
+| 1  |  1 HQ |  1 Plt HQ |
+| 2  |  1 |  1 Plt 1 Sqd |
+| 3  |  2 |  1 Plt 2 Sqd |
+| 4  |  3 |  1 Plt 3 Sqd |
+| 5  |  4 HQ |  2 Plt HQ |
+| 6  |  4 |  2 Plt 1 Sqd |
+| 7  |  5 |  2 Plt 2 Sqd |
+| 8  |  6 |  2 Plt 3 Sqd |
+| 9  |  7 HQ |  3 Plt HQ |
+| 10  |  7 |  3 Plt 1 Sqd |
+| 11  |  8 |  3 Plt 2 Sqd |
+| 12  |  9 |  3 Plt 3 Sqd |
+
+The HQ versions of the callsigns exist because in motorized rifle units, the Plt HQ does not have its own vehicle, so it shares a callsign with the 1st Squad. The "HQ" denotes the difference between them.
+
+The "Platoon" and "Company" indices translate more directly to company and battalion, with the exception that you need to decrease the index by 1 to get the intended number (e. g. index 3 becomes a 2), since there is no 0.
