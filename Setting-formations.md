@@ -7,6 +7,8 @@ This page explains how to set the spawn formation of AI groups, this is most imp
 
 Note that the formation is formed off the first unit, not the middle unit - so Line will spawn all units to the side of the group leader, while Column will spawn them behind the leader.
 
+This formation will not affect the combat formation of AI, it is dynamic.
+
 ### Formation Keys
 Keys: ```Wedge``` ```Line``` ```Column``` ```StaggeredColumn```
 
