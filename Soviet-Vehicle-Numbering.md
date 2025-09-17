@@ -27,7 +27,7 @@ The numbering system works in the same way, it's just that with 3 digits, the la
 | Example 2 | 4  | 3  | 1  | 8  |
 | Meaning 2 | RGT 4  | BTN 3  | COY 1  | PLT 3, Vic 2  |
 | Example 3 | 4  | 7  | 0  | 0 |
-| Meaning 3 | RGT 4  | BTN 7  | COY HQ  | - |
+| Meaning 3 | RGT 4  | BTN 7 (COY) | COY HQ  | - |
 
 In example 1, assuming the parent unit is a Motorized Rifle Regiment, the vehicle could e. g. be a BTR in a motorized infantry platoon as BTN 1-3 would probably be motorized rifle BTNs consisting of motorized rifle companies, while BTN 4 might be a tank BTN.
 
