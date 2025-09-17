@@ -33,6 +33,12 @@ In example 1, assuming the parent unit is a Motorized Rifle Regiment, the vehicl
 
 In that sense, if Example 2 is a Motorized Rifle Division, RGT 4 could be the tank regiment, 3 its third tank BTN and so on.
 
+It follows that when choosing numbers for tank or motorized rifle units, you can (exceptions aside):
+1. Decide whether the division is a tank or motor rifle one. Pick 1-3 if this matches your regiments type or 4 if it's the opposite.
+2. If the regiment type matches the battalion type, again pick 1-3, otherwise 4.
+3. For company, freely pick 1-3 (as the battalion will usually only contain one type of main combat unit).
+4. For vehicle, freely pick 0-9, where 0 is the Company HQ, and, 123 456 789 the three platoons.
+
 Note that e. g. the BTN digit does not necessarily have to be a batallion - it could be any child unit of the regiment, which for combat units is just commonly a batallion.
 Example 3 is such a special case, where RGT 4 is a Motorized Rifle Divisions tank regiment, and BTN 7 the regiments reconnaissance company.
 
