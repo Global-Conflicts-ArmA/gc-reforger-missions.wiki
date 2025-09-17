@@ -17,6 +17,7 @@ The GC Missions Wiki contains information relevant to mission making and other c
 * [[Unit guidelines]] - Requirements for GC Units contributions
 * [[A guide to AI]] - Helps you understand how the Reforger AI works
 * [[Common issues]] - Some common errors that happen in missions or on the server
+* [[Vehicle Numbering]] - How to set vehicle numbers (and which ones)
 
 # Info Board
 * If you use the Igla from WCS armaments, putting it directly into a loadout may result in per frame error spam. For now, consider putting it into a box instead.
