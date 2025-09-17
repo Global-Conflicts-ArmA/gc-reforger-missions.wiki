@@ -44,8 +44,14 @@ Example 3 is such a special case, where RGT 4 is a Motorized Rifle Divisions tan
 
 Note that while the general procedure is always similar, **the system has its quirks and is not always applied in the same way**. Even in the same army, sub units may assign numbers in slightly different ways.
 
-However, this page should give you enough of an understanding to create semi-believable numbering for combat vehicles.
+However, this page should give you enough of an understanding to create believable numbering for combat vehicles.
 
 If you want to learn more:
 - [This page](https://web.archive.org/web/20151030040924/http://www.militaertechnik-der-nva.de/Dokumente/Dokumentationen/[TaktischeNummern](https://web.archive.org/web/20151030040924/http://www.militaertechnik-der-nva.de/Dokumente/Dokumentationen/TaktischeNummern/TaktischeNummern.html)/TaktischeNummern.html) contains more detailed information about how vehicles were numbered in the NVA, with many concrete examples.
 - [This link](https://invenio.bundesarchiv.de/invenio/direktlink/71cd05e6-4b88-45e3-840b-674d75a8c67d/) leads to a downloadable document ("Organigramme") containing divisional ORBATs of the NVA. You can also find ORBATs in other places online, like e. g. [Wikipedia](https://[upload.wikimedia.org/wikipedia/commons/0/00/NVA_LaSK_Orbat.svg](https://upload.wikimedia.org/wikipedia/commons/0/00/NVA_LaSK_Orbat.svg)).
+
+### Combined Arms
+
+When creating combined arms missions, consider what unit the vehicles would come from.
+
+Consider the example of a motorized rifle company being supported by a tank platoon. The companies vehicles might be numbered 3210-3219. The tank platoon would probably come from the regiments tank battalion, so: 3 since it's the same regiment, 4 for regiments tank battalion, 1 2 or 3 for an arbitrary company and 1+2+3, 4+5+6 or 7+8+9 for the tanks.
