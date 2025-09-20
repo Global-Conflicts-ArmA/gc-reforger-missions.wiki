@@ -30,6 +30,7 @@ For this reason, they cannot relilably be detected simply by a loading the missi
 
 List of former causes:
 - Having a second RHS_GroupMaterialController on a vehicle despite there already being one
+- Completely disabling a vehicles damage manager component
 
 ## Replication Stalled
 
