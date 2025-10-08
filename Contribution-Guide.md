@@ -32,11 +32,11 @@ Choose that you want to contribute to the parent project.
 
 You have now downloaded your copy of the repository. To find where this is on your machine, click Repository -> Show in Explorer to open the folder in your windows explorer. Make sure it not not in a OneDrive folder.
 
-Next, open the ArmA Reforger Tools.
+Next, open the Arma Reforger Tools.
 
 ![Screenshot 2025-01-12 093137](https://github.com/user-attachments/assets/667416bf-f641-4c33-8453-85537a7570d6)
 
-In the bottom left, click Add Project -> Add Existing Project. Now navigate to the copy of the repository we cloned a moment ago, and double-click the addon.gproj file. Once that's done, you should see Global Conflicts Missions in the list, and you can work in the workbench on the addon like normal from here. Be sure to follow the guidelines outlined in the repository readme: https://github.com/Global-Conflicts-ArmA/gc-reforger-missions
+In the bottom left, click Add Project -> Add Existing Project. Now navigate to the copy of the repository we cloned a moment ago, and double-click the addon.gproj file. Once that's done, you should see Global Conflicts Missions in the list, and you can work in the Workbench on the addon like normal from here. Structure and content guidelines can be found [here](https://github.com/Global-Conflicts-ArmA/gc-reforger-missions/wiki/Mission-guidelines).
 
 ## Committing
 
