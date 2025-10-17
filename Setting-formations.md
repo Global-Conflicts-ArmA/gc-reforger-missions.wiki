@@ -12,4 +12,4 @@ This formation will not affect the combat formation of AI, it is dynamic.
 ### Formation Keys
 Keys: ```Wedge``` ```Line``` ```Column``` ```StaggeredColumn```
 
-If the component is disabled (or a different, invalid key is entered), characters spawn directly next to each other, basically a line without wasted space inbetween characters. Many mission makers choose this as their player spawn formation, e. g. by making the formation field empty.
+If the component is disabled (or a different, invalid key is entered), characters spawn directly next to each other, basically a line without wasted space inbetween characters. Many mission makers choose this as their player spawn formation.
