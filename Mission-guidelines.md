@@ -12,6 +12,7 @@ Header naming convention: The name of the mission header config file matches the
 - Mission authors should never create overrides, whether to scripts or to prefabs, since they affect everything on the server.
 - Do not use content from mods which are not part of the modpack without approval - otherwise, your mission will likely not be accepted.
 - When changing existing content that was not created by you (often welcomed), please discuss it with the original author.
+- You cannot include newly generated navmesh data, use the TILW_NavmeshRegenComponent instead.
 
 ## Images
 
