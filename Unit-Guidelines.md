@@ -14,7 +14,7 @@ Characters should use the following inheritance structure:
 
 Characters should also follow these guidelines:
 - Medic characters must have a finished loadout. It does not need to meet specific item requirements, but should be "finished" in the sense of not requiring GM intervention.
-- Entity names should be set in the EditableEntityComponent, not the PlayableComponent. When available, it is recommended to use localization keys (look at e. g. vanilla units) instead of plain text.
+- Character names should be set in the EditableCharacterComponent, not the PlayableComponent. When available, it is recommended to use localization keys (look at e. g. vanilla units) instead of plain text.
 - Playable characters must have Playable ticked in their PS_PlayableComponent to be playable. Their name should end with _P.
 - If a mission maker needs a very customized prefab variant that is not commonly useful, they may themselves inherit it from an existing character and include it in their mission folder. Always use inheritance for making selective changes.
 
