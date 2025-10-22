@@ -36,7 +36,8 @@ List of former causes:
 
 This kick does not usually happen in a local testing environment, but when playing on the server.
 
-It kicks individual (possibly several at once, usually not all) players and can e. g. be caused by very brief server main thread freezes (e. g. if a lot of stuff was spawned at once, though framework and vanilla features attempt to somewhat mitigate this).
+It kicks individual (often several at once, usually not all) players and happens when the replication state is irreversably corrupted.
+It can be caused by a variety of things, the concrete source may be hard to track down. However, it is usually not caused by an error in mission design.
 
 ## Script Mismatch
 
