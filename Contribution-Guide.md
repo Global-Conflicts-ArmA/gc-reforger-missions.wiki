@@ -15,7 +15,7 @@ Once installed, click Sign in to GitHub.com and use the same account you created
 
 While logged in to GitHub, visit https://github.com/Global-Conflicts-ArmA/gc-reforger-missions and click "x Branches" then click [New Branch](https://github.com/Global-Conflicts-ArmA/gc-reforger-missions/branches) at the top right.
 
-![Screenshot 2025-01-12 092627](https://github.com/user-attachments/assets/54eaa11c-0c79-426c-baf5-b08cd25358c4)
+<img width="642" height="340" alt="image" src="https://github.com/user-attachments/assets/8548d224-cf74-44d4-9d2d-0b58aa053cc1" />
 
 On the "Create a branch" popup, make sure the "Source" is set to "master", enter your new branch name (choose something that makes sense, like the name of the mission you're about to work on), then click "Create new branch".
 
@@ -24,13 +24,19 @@ On the "Create a branch" popup, make sure the "Source" is set to "master", enter
 In the GitHub desktop app, click Clone a repository from the internet, then choose gc-reforger-missions in the list.
 
 ![Screenshot 2025-01-12 092814](https://github.com/user-attachments/assets/7f0b4227-eeda-4c8f-96cd-f1c8722da56b)
-![Screenshot 2025-01-12 092820](https://github.com/user-attachments/assets/f4e3946b-02da-4711-a8c3-aa726f98d04d)
+<img width="1205" height="822" alt="image" src="https://github.com/user-attachments/assets/ef3e4f0b-89e4-4a62-b1f1-99af5a8bc670" />
 
-Choose that you want to contribute to the parent project.
-
-![Screenshot 2025-01-12 092930](https://github.com/user-attachments/assets/4c9c35f9-b73e-4be2-94e5-8bfdf50dc452)
+<img width="1188" height="812" alt="image" src="https://github.com/user-attachments/assets/455f1259-bb56-46a5-a767-b22aa1b9f6aa" />
 
 You have now downloaded the repository. To find where this is on your machine, click Repository -> Show in Explorer to open the folder in your windows explorer. Make sure it not not in a OneDrive folder.
+
+### Switch branch
+Click the "Current branch" at the top of GitHub Desktop and you'll get a dropdown of the available branches, select the one you created earlier to switch to it.
+<img width="1187" height="811" alt="image" src="https://github.com/user-attachments/assets/8b046093-008a-4709-98f0-0713263c0f22" />
+
+You'll see you've now switched to that branch and any commits will be made on that branch, **NOT THE MASTER BRANCH**.
+<img width="1182" height="806" alt="image" src="https://github.com/user-attachments/assets/cbb84537-0ddc-4653-9301-12628785e597" />
+
 
 Next, open the Arma Reforger Tools.
 
@@ -54,4 +60,6 @@ We may leave comments on the pull request itself to request changes, but if you 
 
 ## Later: keeping your local copy of the repository up to date
 
-When you come to making your next mission, you may find the repo has been modified by others. To get up to date, switch back to the "master" branch and do a fetch and pull. Similarly to when we opened the pull request, you will see a notification that your branch is so many commits behind the master branch. If necessary you can rebase the master branch on your branch, or create a new branch with the source as "master".
+When you come to making your next mission, you may find the repo has been modified by others. To get up to date, switch back to the "master" branch and do a fetch and pull and then create a new branch from the "master" branch. Similarly to when we opened the pull request, you will see a notification that your branch is so many commits behind the master branch.
+
+If you want to keep working on a pre-existing branch but need the latest updates from the "master" branch you either click "Branch -> Update from master" or you can rebase the master branch on your branch by clicking "Branch -> Rebase current branch..." then select "master" and click "Rebase".
