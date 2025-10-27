@@ -21,7 +21,7 @@ On the "Create a branch" popup, make sure the "Source" is set to "master", enter
 
 ## Downloading your repo and adding it to the workbench
 
-In the GitHub desktop app, click Clone a repository from the internet, then choose gc-reforger-missions in the list.
+In the GitHub desktop app, click Clone a repository from the internet, then choose gc-reforger-missions in the list, or clone from a URL and input: `https://github.com/Global-Conflicts-ArmA/gc-reforger-missions.git`.
 
 ![Screenshot 2025-01-12 092814](https://github.com/user-attachments/assets/7f0b4227-eeda-4c8f-96cd-f1c8722da56b)
 <img width="1205" height="822" alt="image" src="https://github.com/user-attachments/assets/ef3e4f0b-89e4-4a62-b1f1-99af5a8bc670" />
@@ -53,6 +53,13 @@ The commit now exists on your local git. To push it to your GitHub repository, s
 ## Opening a pull request
 
 In the GitHub website, visit the missions repository. You should see that your branch is 1 commit ahead of the master branch. Under this notification, click contribute -> Open pull request.
+
+Or go to "Pull requests" and then click "New pull request" on the right.
+<img width="1457" height="367" alt="image" src="https://github.com/user-attachments/assets/c9af3daf-66c3-4327-ba88-90ff79fd2bcc" />
+
+Select your branch to make the pull request from as the "compare" input and "base" should always be "master".
+<img width="1437" height="527" alt="image" src="https://github.com/user-attachments/assets/1a39f64d-3a90-46d5-b19a-09afcc0eb931" />
+
 
 Add a title with your mission name, and put any information that we need to know in the description to review your mission. Click create pull request, and then your part is done - we'll merge and release your mission when it's good to go.
 
