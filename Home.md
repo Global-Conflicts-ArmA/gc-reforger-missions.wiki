@@ -5,7 +5,7 @@ The GC Missions Wiki contains information relevant to mission making and other c
 
 ## Getting started
 * [[Contribution Guide]] - How to set up tools & repository, required before you can start mission making
-* [[MM guide|https://docs.google.com/document/d/1yRKSkQ0XSYyxI8OqAjnzKEY8OA1gKogqq4VydXl47OY]] - How to make your first mission
+* [[Mission Making guide|https://docs.google.com/document/d/1yRKSkQ0XSYyxI8OqAjnzKEY8OA1gKogqq4VydXl47OY]] - How to make your first mission
 * [[TilW Framework]] - Creating mission logic
 * [[Official Bohemia Interactive guides]] - General modding information
 
