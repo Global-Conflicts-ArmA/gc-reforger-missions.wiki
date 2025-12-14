@@ -47,8 +47,8 @@ Note that while the general procedure is always similar, **the system has its qu
 However, this page should give you enough of an understanding to create believable numbering for combat vehicles.
 
 If you want to learn more:
-- [This page](https://web.archive.org/web/20151030040924/http://www.militaertechnik-der-nva.de/Dokumente/Dokumentationen/[TaktischeNummern](https://web.archive.org/web/20151030040924/http://www.militaertechnik-der-nva.de/Dokumente/Dokumentationen/TaktischeNummern/TaktischeNummern.html)/TaktischeNummern.html) contains more detailed information about how vehicles were numbered in the NVA, with many concrete examples.
-- [This link](https://invenio.bundesarchiv.de/invenio/direktlink/71cd05e6-4b88-45e3-840b-674d75a8c67d/) leads to a downloadable document ("Organigramme") containing divisional ORBATs of the NVA. You can also find ORBATs in other places online, like e. g. [Wikipedia](https://[upload.wikimedia.org/wikipedia/commons/0/00/NVA_LaSK_Orbat.svg](https://upload.wikimedia.org/wikipedia/commons/0/00/NVA_LaSK_Orbat.svg)).
+- [This page](https://web.archive.org/web/20151030040924/http://www.militaertechnik-der-nva.de/Dokumente/Dokumentationen/TaktischeNummern.html) contains more detailed information about how vehicles were numbered in the NVA, with many concrete examples.
+- [This link](https://invenio.bundesarchiv.de/invenio/direktlink/71cd05e6-4b88-45e3-840b-674d75a8c67d/) leads to a downloadable document ("Organigramme") containing divisional ORBATs of the NVA. You can also find ORBATs in other places online, like e. g. [Wikipedia](https://upload.wikimedia.org/wikipedia/commons/0/00/NVA_LaSK_Orbat.svg).
 
 ### Combined Arms
 
