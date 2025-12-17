@@ -37,7 +37,7 @@ Briefings should include the following information (this is not a complete list,
 All content (this also applies to GC Units) is uploaded to the Arma Reforger Workshop, which is subject to the [Workshop Terms](https://reforger.armaplatform.com/workshop-terms) and additional moderation policy not directly mentioned in the TOS. Any content you create has to comply with these rules, otherwise we risk getting in trouble with BI.
 
 Some of these rules are:
-- Do not upload content that infringes on commonly enforced copyright (e. g. don't upload license-restricted music or game assets you don't have a license to)
+- Do not upload content that infringes on commonly enforced copyright (e. g. don't upload license-restricted music or ripped assets)
 - Do not upload obscene, offensive, sexual, racist or otherwise clearly objectionable content.
 - Do not actively depict things like acts of terrorism (a military fighting members of a terror group is fine, but not e. g. a mission where one faction commits an actual terror attack)
 - Avoid directly depicting the most extreme real-world groups like ISIS or the SS. You can take inspiration but there should not be any direct depiction.
