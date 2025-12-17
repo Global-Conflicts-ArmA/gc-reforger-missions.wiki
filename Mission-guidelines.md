@@ -42,3 +42,5 @@ Some of these rules are:
 - Do not actively depict things like acts of terrorism (a military fighting members of a terror group is fine, but not e. g. a mission where one faction commits an actual terror attack)
 - Avoid directly depicting the most extreme real-world groups like ISIS or the SS. You can take inspiration (e. g. unspecified, generic or fictional faction inspired by the real one) but there should not be any direct depiction or mentioning of the real group.
 - Do not upload banned logos / insignia, like e. g. a swastika or IS flag.
+
+When in doubt, you can ask in the ARMA discords #workshop_admin channel.
