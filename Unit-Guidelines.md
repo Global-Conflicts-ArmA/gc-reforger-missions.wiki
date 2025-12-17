@@ -1,5 +1,7 @@
 When creating new groups and characters, especially when for GC Units, it is important to comply with the guidelines listed on this page.
 
+Some of the [[Mission Guidelines]] also apply, in particular the things said about images and workshop terms.
+
 # Characters
 
 ## Character Inheritance
