@@ -31,3 +31,14 @@ Briefings should include the following information (this is not a complete list,
 - Overview description that is visible before slotting and summarizes what the mission is about, if that is not obvious
 - Briefing, visible in the briefing phase - e. g. five paragraph order, but following this format is not mandatory
 - The mission notes should contain a summary of end conditions, setup timer duration and other relevant information
+
+## Workshop Terms
+
+All content (this also applies to GC Units) is uploaded to the Arma Reforger Workshop, which is subject to the [Workshop Terms](https://reforger.armaplatform.com/workshop-terms) and additional moderation policy not directly mentioned in the TOS. Any content you create has to comply with these rules, otherwise we risk getting in trouble with BI.
+
+Some of these rules are:
+- Do not upload content that infringes on commonly enforced copyright (e. g. don't upload license-restricted music or game assets you don't have a license to)
+- Do not upload obscene, offensive, sexual, racist or otherwise clearly objectionable content.
+- Do not actively depict things like acts of terrorism (a military fighting members of a terror group is fine, but not e. g. a mission where one faction commits an actual terror attack)
+- Avoid directly depicting the most extreme real-world groups like ISIS or the SS. You can take inspiration but there should not be any direct depiction.
+- Do not upload banned logos / insignia, like e. g. a swastika or IS flag.
