@@ -49,7 +49,7 @@ This is almost always caused by mod corruption:
 
 If only individual players cannot join, it is clientside corruption. If nobody can join, it is server side corruption.
 
-Either way, the only solution is to delete and redownload the corrupted mods, which are usually among the most recently updated ones.
+Either way, the only solution is to repair or delete and redownload the corrupted mods, they can be identified by using the repair / validation tool found in the main menus mod manager.
 
 ## Failed to download
 
