@@ -19,6 +19,7 @@ The GC Missions Wiki contains information relevant to mission making and other c
 * [[Common issues]] - Some common errors that happen in missions or on the server
 * [[Vehicle Numbering]] - How to set vehicle numbers (and which ones)
 * [[Setting formations]] - Changing the spawn formation of groups
+* [[Radios]] - How Radios work now at GC and which are available
 
 # Info Board
 * If you use the Igla from WCS armaments, putting it directly into a loadout may result in per frame error spam. For now, consider putting it into a box instead.
