@@ -35,7 +35,7 @@ The following are the available radios in the pack:
 | AN/PRC-152     | 5000m       | LR      |
 | AN/PRC-163*     | 5000m       | LR      |
 | 'Kombat Radio'     | 10000m       | LR      |
-| H4885 PRR     | 500m       | SR      |
+| H4855 PRR     | 500m       | SR      |
 
 ### Russian Radios
 | Radio | Range | LR or SR |
