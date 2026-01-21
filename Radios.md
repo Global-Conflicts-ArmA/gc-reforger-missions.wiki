@@ -27,8 +27,8 @@ The following are the available radios in the pack:
 ### British Radios
 | Radio | Range | LR or SR |
 | ---         |     ---      |          --- |
-| UK/PRC-349   | 800m     | LR    |
-| UK/PRC-350     | 1500m       | LR      |
+| UK/PRC-349   | 650m     | LR    |
+| UK/PRC-350     | 1300m       | LR      |
 | UK/PRC-351     | 3500m       | LR      |
 | UK/PRC-320     | 10000m       | LR      |
 | UK/PRC-319     | 20000m       | LR      |
@@ -50,7 +50,7 @@ The following are the available radios in the pack:
 | ---         |     ---      |          --- |
 | R-148   | 500m     | LR    |
 | R-107M     | 4500m       | LR      |
-| Rf-10     | 1000m       | LR      |
+| RF-10     | 800m       | LR      |
 
 ### CDF Radios
 | Radio | Range | LR or SR |
