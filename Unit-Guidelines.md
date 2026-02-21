@@ -2,6 +2,10 @@ When creating new groups and characters, especially when for GC Units, it is imp
 
 Some of the [[Mission Guidelines]] also apply, in particular the things said about images and workshop terms.
 
+> [!NOTE]
+> Creating _P groups and characters is no longer required and should not be done for future factions!
+> Just create regular "AI" prefabs, then tick "Set Playable" on the group after placing it in the mission.
+
 # Characters
 
 ## Character Inheritance
