@@ -60,7 +60,7 @@ Consider the example of a motorized rifle company being supported by a tank plat
 
 We usually also use these numbers as callsigns for player groups. Note that this only applies to factions with Soviet-style callsigns.
 
-To configure them, go into the groups PS_GroupCallsignAssigner component (or add one if the group does not have it).
+To configure them, go into the groups PS_GroupCallsignAssigner component and enable it. Every group has one.
 
 In there, you can set a Company, Platoon and Squad callsign index. In the case of Soviet-style callsign confiigs, these do not directly translate to the vehicle numbers or actual platoons though.
 
