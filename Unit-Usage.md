@@ -32,7 +32,7 @@ This page is meant to document our loadouts, and how they are roughly supposed t
 | 1989 UKSF | Mid-Late 80s SAS/SBS | 1985-1995 |
 | 1991 Fusiliers | Desert DPM Fusiliers, Gulf War infantry | 1990-1995 |
 | 1991 UKSF | Desert DPM SAS/SBS, Gulf War SF | 1990-1995 |
-| 1993 Army | Same as 1989 but with CBA body armour | 1993-1997 |
+| 1993 Army | Same as 1989 but with CBA body armour | 1993-1995 |
 | 2024 Light Infantry | Modern Rifles/etc, MTP + L85A3 | 2017-present |
 | 2024 Royal Marines | Modern Royal Marines, Multicam + L403A1 | 2024-present |
 | 2024 UKSF | Modern SAS, Multicam + L119A2 | 2024-present |
