@@ -51,10 +51,10 @@ Planned rework:
 
 | Name | Description | Quality |  Validity |
 | --- | --- | --- | --- |
-| MSV89 | 1989 motor rifle loadout, M88 and 6B3 | ? | 1987-1989 |
-| MSV86A | Mid/late Afghan War loadout, M88 based | ? | 1985-1989 |
-| MSV80 | 1980 motor rifle loadout, M69 and AK-74 | ? | 1979-1986 |
-| MSV75 | 1975 motor rifle loadout, M69 and AKM | ? | 1973-1979 |
+| MSV 89 | 1989 motor rifle loadout, M88 and 6B3 | - | 1987-1989 |
+| MSV 85 A | Mid/late Afghan War loadout, M88 based | *** | 1985-1989 |
+| MSV 80 | 1980 motor rifle loadout, M69 and AK-74 | *** | 1979-1986 |
+| MSV 75 | 1975 motor rifle loadout, M69 and AKM | - | 1973-1979 |
 
 ### Russia
 | Name | Description | Quality |  Validity |
@@ -63,9 +63,9 @@ Planned rework:
 | 1993 VMF | Naval Infantry in VSR-93, First Chechen War inspo | ? |  1993-1999 |
 | 2001 MSV | Motor Rifles in Flora, still with late Soviet gear | ? |  2000-2006 |
 | 2008 MSV | Motor Rifles in Flora, mid 2000s kit, Arma 2 / Georgia | ? |  2006-2010 |
-| RHS MSV (VKPO_Demiseason) | Motor Rifles in EMR, 2010s kit | ? |  2011-2022 |
+| RHS MSV (VKPO_Demiseason) | Motor Rifles in EMR, 2010s kit | ** |  2011-2022 |
 | 2018 MSV, Syrian Digital | Motor Rifles in Syrian Digital kit, RU in Syria | ? | 2017-2020 |
-| RHS SSO | Spetsnaz in EMR/ATACS. Not recommended for use | ? |  2020-present |
-| RHS VV | SOBR internal security in Multicam/black. Not recommended for use | ? | 2020-present |
-| 2025 MSV | Motor Rifles in Multicam/EMR mix, as seen on liveleak | ? | 2024-present |
+| RHS SSO | Spetsnaz in EMR/ATACS. Not recommended for use | * |  2020-present |
+| RHS VV | SOBR internal security in Multicam/black. Not recommended for use | * | 2020-present |
+| 2025 MSV | Motor Rifles in Multicam/EMR mix, as seen on liveleak | *** | 2024-present |
 | 2025 VDV | VDV in EMR/ATACS, modern VKPO3 kit | ? |  2024-present |
