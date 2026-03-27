@@ -18,6 +18,14 @@ This page is meant to document our loadouts, and how they are roughly supposed t
 | 2020 Army Rangers | US Army Rangers in Multicam | 2020-2023 |
 | 2025 Marines | USMC in Marpat, M27 IAR, more modern kit | 2025-present |
 
+### Canada
+
+| Name | Description | Validity |
+| --- | --- | --- |
+| 1987 Army | Late cold war, Olive + M1 Helmets | 1985-1992 |
+| 1993 Army | Similar to above (?) | 1993-1997 |
+| 2025 Army | Modern Canadians, all 3 CADPAT variants | 2020-present |
+
 ### USSR
 Planned rework:
 
