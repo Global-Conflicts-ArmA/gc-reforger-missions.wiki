@@ -7,7 +7,7 @@ This page is meant to document our loadouts, and how they are roughly supposed t
 | 1975 Infantry (OD) | Late/post Vietnam infantry in Olive Drab, M1 Helmets | 1975-1981 |
 | 1981 Infantry (Woodland) | Early 80s infantry in BDU, M1 Helmets | 1981-1985 |
 | 1986 Infantry | Mid-Late 80s infantry in BDU/DBDU, PASGT, introduction of M249 | 1986-2001 |
-| 1989 Infantry | Likely duplicate of above | 1986-2001 |
+| 1989 Infantry | Similar to above, but with M16A2 | 1986-2001 |
 | 2003 Infantry | Early GWOT Infantry in BDU/DCU, introduction of M4, missing IBA | 2001-2005 |
 | 2006 Navy SEALs | Early GWOT Navy SEALs in BDU, DCU, UCP | 2006-2009 |
 | 2009 Rangers | US Army Rangers in UCP | 2006-2010 |
