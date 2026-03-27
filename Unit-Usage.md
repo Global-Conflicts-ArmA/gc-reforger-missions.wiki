@@ -19,12 +19,14 @@ This page is meant to document our loadouts, and how they are roughly supposed t
 | 2025 Marines | USMC in Marpat, M27 IAR, more modern kit | 2025-present |
 
 ### USSR
+Planned rework:
 
 | Name | Description | Validity |
 | --- | --- | --- |
-| M88 | Generic M88 Soviet motor rifle loadout | 1986-1989 |
-| M88A | Mid to late Afghan War specific M88 loadout | 1985-1989 |
-| M69 | Generic M69 Soviet motor rifle loadout, can also be used for early Afghan war | 1975-1986 |
+| M88 | 1989 motor rifle loadout, M88 and 6B3 | 1987-1989 |
+| M88A | Mid/late Afghan War loadout, M88 based | 1985-1989 |
+| M69 | 1980 motor rifle loadout, M69 and AK-74 | 1979-1986 |
+| M69 | 1975 motor rifle loadout, M69 and AKM | 1970-1979 |
 
 ### Russia
 | Name | Description | Validity |
