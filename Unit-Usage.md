@@ -23,10 +23,10 @@ Planned rework:
 
 | Name | Description | Validity |
 | --- | --- | --- |
-| MR89 | 1989 motor rifle loadout, M88 and 6B3 | 1987-1989 |
-| MR86A | Mid/late Afghan War loadout, M88 based | 1985-1989 |
-| MR80 | 1980 motor rifle loadout, M69 and AK-74 | 1979-1986 |
-| MR75 | 1975 motor rifle loadout, M69 and AKM | 1973-1979 |
+| MSV89 | 1989 motor rifle loadout, M88 and 6B3 | 1987-1989 |
+| MSV86A | Mid/late Afghan War loadout, M88 based | 1985-1989 |
+| MSV80 | 1980 motor rifle loadout, M69 and AK-74 | 1979-1986 |
+| MSV75 | 1975 motor rifle loadout, M69 and AKM | 1973-1979 |
 
 ### Russia
 | Name | Description | Validity |
