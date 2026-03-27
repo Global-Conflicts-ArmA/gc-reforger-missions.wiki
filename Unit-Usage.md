@@ -4,7 +4,7 @@ This page is meant to document our loadouts, and how they are roughly supposed t
 
 | Name | Description | Validity |
 | --- | --- | --- |
-| 1975 Infantry (OD) | Late/post Vietnam infantry in Olive Drab, M1 Helmets | 1975-1981 |
+| 1975 Infantry (OD) | Late/post Vietnam infantry in Olive Drab, M1 Helmets, fewer radios | 1975-1981 |
 | 1981 Infantry (Woodland) | Early 80s infantry in BDU, M1 Helmets | 1981-1985 |
 | 1986 Infantry | Mid-Late 80s infantry in BDU/DBDU, PASGT, introduction of M249 | 1986-2001 |
 | 1989 Infantry | Similar to above, but with M16A2 | 1986-2001 |
