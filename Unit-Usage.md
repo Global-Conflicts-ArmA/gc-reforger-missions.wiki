@@ -22,10 +22,10 @@ This page is meant to document our loadouts, and how they are roughly supposed t
 
 | Name | Description | Validity |
 | --- | --- | --- |
-| 1983 Light Infantry | Early 80s Rifles, SLRs + DPM | 1968-1984 |
-| 1983 Paras | Early 80s Parachute Regiment, Falklands | 1968-1984 |
-| 1983 Marines | Early 80s Royal Marines, Falklands | 1968-1984 |
-| 1983 SF | Early 80s SAS/SBS, Falklands | 1968-1984 |
+| 1983 Light Infantry | Early 80s Rifles, SLRs + DPM | 1978-1984 |
+| 1983 Paras | Early 80s Parachute Regiment, Falklands | 1978-1984 |
+| 1983 Marines | Early 80s Royal Marines, Falklands | 1978-1984 |
+| 1983 SF | Early 80s SAS/SBS, Falklands | 1978-1984 |
 | 1989 Light Infantry | Mid-Late 80s Rifles, L85s + DPM | 1985-1995 |
 | 1989 Paras | Mid-Late 80s Parachute Regiment | 1985-1995 |
 | 1989 Marines | Mid-Late 80s Royal Marines | 1985-1995 |
