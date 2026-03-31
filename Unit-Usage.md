@@ -54,7 +54,7 @@ Planned rework:
 | MSV 89 | 1989 motor rifle loadout, M88 and 6B3 | - | 1987-1989 |
 | MSV 85 A | Mid/late Afghan War loadout, M88 based | *** | 1985-1989 |
 | MSV 80 | 1980 motor rifle loadout, M69 and AK-74 | *** | 1979-1986 |
-| MSV 75 | 1975 motor rifle loadout, M69 and AKM | - | 1973-1979 |
+| MSV 75 | 1975 motor rifle loadout, M69 and AKM | *** | 1973-1979 |
 
 ### Russia
 | Name | Description | Quality |  Validity |
