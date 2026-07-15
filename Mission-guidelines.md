@@ -6,6 +6,7 @@ This page contains some guidelines relating to mission making, it is not a compl
 - Custom prefabs which are only meant to be used by this particular mission should be saved in worlds/AuthorName/MissionName/Prefabs/prefab.et, so together with the world. Prefabs useful to everyone should usually be contributed to GC Units.
 - World naming convention: Mission world names do not include spaces, type or player count, also keep them in PascalCase like e. g. "RoutePierre".
 Header naming convention: The name of the mission header config file matches the name of the world file, but the mission name specified in the header follows the "TYPE (MIN-MAX) MissionName" format, so for example "COOP (5-13) Gull Bay Guns". Only that last part is mandatory, file names are a recommendation. The mission name in the header can not be longer than 50 characters, else the upload will fail.
+- In the bottom of your mission header, you MUST define "GC Metadata" - this is used to fill info on the website. Explanations can be found when hovering over the attributes.
 
 ## Content
 
