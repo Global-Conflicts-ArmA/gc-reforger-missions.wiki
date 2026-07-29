@@ -16,7 +16,6 @@ All radios available for use in missions are now in one place, in the `GC-Units 
 
 The following are the available radios in the pack:
 
-### American radios
 | Radio | Range | LR or SR | Used by
 | ---         |     ---      |          --- |        --- |
 | AN/PRC-68   | 500m     | LR    | US, TKA |
