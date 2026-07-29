@@ -10,9 +10,8 @@ Some older radios have a short range, but are not squad net radios, and will be 
 Currently the ony 'short range' (SR) radio is the AN/PRC-343 (called H4855 in British units).   
 
 All radios available for use in missions are now in one place, in the `GC-Units > Prefabs > Items > Equipment > Radios` folder.   
-Radios have been put into folders by faction encryption so they should be easier to find.
 
-**Using the radios with the correct faction key is no longer technically required, you can use any radio and it will automatically set the key as long as it is spawned in the inventory of a character.**
+**Radio faction encryption has been removed, this is now configured automatically.**
 ***
 
 The following are the available radios in the pack:
