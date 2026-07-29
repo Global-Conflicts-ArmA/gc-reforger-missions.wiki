@@ -35,9 +35,9 @@ The following are the available radios in the pack:
 | AN/PRC-163*     | 5000m       | LR      | UK |
 | 'Kombat Radio'     | 10000m       | LR      | UK, CDF |
 | H4855 PRR     | 500m       | SR      | UK |
-| R-147   | 750m     | LR    | USSR |
-| R-147P   | 0m     | LR   | USSR |
-| R-148   | 500m     | LR    | USSR, FIA, CDF, SEP, TKA, IRA |
+| R-147   | 750m     | LR  (PLT)   | USSR |
+| R-147P   | 0m     | LR (PLT)  | USSR |
+| R-148   | 1500m     | LR  (COY)  | USSR, FIA, CDF, SEP, TKA, IRA |
 | R-107M     | 4500m       | LR      | USSR, FIA, SEP, ARG |
 | R-187P1     | 4000m       | LR      | USSR, SEP, INS |
 | R-168     | 10000m       | LR      | USSR |
