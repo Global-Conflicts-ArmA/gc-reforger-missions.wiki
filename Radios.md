@@ -16,63 +16,29 @@ Radios have been put into folders by faction encryption so they should be easier
 ***
 
 The following are the available radios in the pack:
+
 ### American radios
-| Radio | Range | LR or SR |
-| ---         |     ---      |          --- |
-| AN/PRC-68   | 500m     | LR    |
-| AN/PRC-77     | 3500m       | LR      |
-| AN/PRC-152A     | 5000m       | LR      |
-| AN/PRC-119     | 10000m       | LR      |
-| AN/PRC-163*     | 5000m       | LR      |
-| AN/PRC-343 PRR    | 500m       | SR      |
-
-### British Radios
-| Radio | Range | LR or SR |
-| ---         |     ---      |          --- |
-| UK/PRC-349   | 650m     | LR    |
-| UK/PRC-350     | 1300m       | LR      |
-| UK/PRC-351     | 3500m       | LR      |
-| UK/PRC-320     | 10000m       | LR      |
-| UK/PRC-319     | 20000m       | LR      |
-| AN/PRC-152     | 5000m       | LR      |
-| AN/PRC-163*     | 5000m       | LR      |
-| 'Kombat Radio'     | 10000m       | LR      |
-| H4855 PRR     | 500m       | SR      |
-
-### Russian Radios
-| Radio | Range | LR or SR |
-| ---         |     ---      |          --- |
-| R-148   | 500m     | LR    |
-| R-107M     | 4500m       | LR      |
-| R-187P1     | 4000m       | LR      |
-| R-168     | 10000m       | LR      |
-
-### FIA Radios
-| Radio | Range | LR or SR |
-| ---         |     ---      |          --- |
-| R-148   | 500m     | LR    |
-| R-107M     | 4500m       | LR      |
-| RF-10     | 800m       | LR      |
-
-### CDF Radios
-| Radio | Range | LR or SR |
-| ---         |     ---      |          --- |
-| R-148   | 500m     | LR    |
-| 'Kombat Radio'     | 10000m       | LR      |
-
-### Separatist Radios
-| Radio | Range | LR or SR |
-| ---         |     ---      |          --- |
-| R-148   | 500m     | LR    |
-| R-107M     | 4500m       | LR      |
-| R-187P1     | 4000m       | LR      |
-
-### Takistan Radios
-| Radio | Range | LR or SR |
-| ---         |     ---      |          --- |
-| R-148   | 500m     | LR    |
-| AN/PRC-68   | 500m     | LR    |
-| AN/PRC-77     | 3500m       | LR      |
-
-### Others Radios
-IRA, Argentina & Insurgent factions also get a R-148, R-107M and R-187P1, respectively.
+| Radio | Range | LR or SR | Used by
+| ---         |     ---      |          --- |        --- |
+| AN/PRC-68   | 500m     | LR    | US, TKA |
+| AN/PRC-77     | 3500m       | LR      | US, TKA |
+| AN/PRC-152A     | 5000m       | LR      | US |
+| AN/PRC-119     | 10000m       | LR      | US |
+| AN/PRC-163*     | 5000m       | LR      | US |
+| AN/PRC-343 PRR    | 500m       | SR      | US |
+| UK/PRC-349   | 650m     | LR    | UK |
+| UK/PRC-350     | 1300m       | LR      | UK |
+| UK/PRC-351     | 3500m       | LR      | UK |
+| UK/PRC-320     | 10000m       | LR      | UK |
+| UK/PRC-319     | 20000m       | LR      | UK |
+| AN/PRC-152     | 5000m       | LR      | UK |
+| AN/PRC-163*     | 5000m       | LR      | UK |
+| 'Kombat Radio'     | 10000m       | LR      | UK, CDF |
+| H4855 PRR     | 500m       | SR      | UK |
+| R-147   | 750m     | LR    | USSR |
+| R-147P   | 0m     | LR   | USSR |
+| R-148   | 500m     | LR    | USSR, FIA, CDF, SEP, TKA, IRA |
+| R-107M     | 4500m       | LR      | USSR, FIA, SEP, ARG |
+| R-187P1     | 4000m       | LR      | USSR, SEP, INS |
+| R-168     | 10000m       | LR      | USSR |
+| RF-10     | 800m       | LR      | FIA |
