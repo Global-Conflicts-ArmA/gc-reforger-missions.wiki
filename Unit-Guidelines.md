@@ -13,7 +13,7 @@ Some of the [[Mission Guidelines]] also apply, in particular the things said abo
 Characters should use the following inheritance structure:
 - A common AI base character. Example: New Character_FKEY_Base.et, inheriting from existing Character_Base.et (you may duplicate an existing faction base character, this is equivalent in terms of inheritance)
 - All other AI characters should inherit common properties from the base character, and only have role-specific properties. In some cases e. g. an intermediary RifleBase / PistolBase character can also make sense.
-- If multiple characters are identical with only tiny changes (like name, e. g. vehicle gunner + driver), it can make sense to create a common CrewBase character which Gunner and Driver inherit from, only changing the name.
+- If multiple characters are identical with only tiny changes (like name, e. g. vehicle gunner + driver), it can make sense to e. g. create a common CrewBase character which Gunner and Driver inherit from, only changing the name.
 
 ## Other character guidelines
 
