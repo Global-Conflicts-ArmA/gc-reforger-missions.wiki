@@ -29,15 +29,11 @@ Characters should also follow these guidelines:
 
 Groups should use the following inheritance structure:
 - A common AI base group prefab, analogous to the character base prefab (a new group base prefab is not necessarily required when just creating a new branch, you only need to do this if you're actually adding shared properties to it). Example: New Group_FKEY_Base.et inheriting from Group_Base.et, or Group_US_LAR_Base.et inheriting from the existing Group_US_Base.et
-- AI groups inheriting from the base group, with non-playable AI characters in their characters array
-- Playable _P groups inheriting from their AI counterpart, with _P characters in their characters array
 
 ## Other group guidelines
 
-- Playable groups must end with _P, and have a PS_GroupCallsignAssigner component.
-- Only the playable group variants should contain crew, as crew is almost never needed when placing AI groups and instead spawned directly in a vehicle.
+- For squads that contain crew, like e. g. a motorized rifle squad, another group without crew should be created (e. g. rifle squad). These are e. g. useful for spawning of AI (since AI vehicles are placed separately).
 - You may include a sources.txt file alongside your groups, listing where your information is from. This can help others who may want to contribute at a later date.
-- You may predefine CSI fireteam colors using the array, but this is not required.
 
 # Factions
 
