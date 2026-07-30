@@ -13,8 +13,6 @@ Some of the [[Mission Guidelines]] also apply, in particular the things said abo
 Characters should use the following inheritance structure:
 - A common AI base character. Example: New Character_FKEY_Base.et, inheriting from existing Character_Base.et (you may duplicate an existing faction base character, this is equivalent in terms of inheritance)
 - All other AI characters should inherit common properties from the base character, and only have role-specific properties. In some cases e. g. an intermediary RifleBase / PistolBase character can also make sense.
-- All playable characters should inherit from their AI counterpart, their only property should be playability.
-- If two loadouts are identical in every way that matters for AI, they may be merged (e. g. "Driver", "Gunner" into "Crew"), and multiple playable characters may inherit from it and make small scale changes in addition to playability (e. g. name).
 
 ## Other character guidelines
 
