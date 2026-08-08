@@ -40,7 +40,7 @@ All content (this also applies to GC Units) is uploaded to the Arma Reforger Wor
 Some of these rules are:
 - Do not upload content that infringes on commonly enforced copyright (e. g. don't upload license-restricted music or ripped assets)
 - Do not upload obscene, offensive, sexual, racist or otherwise clearly objectionable content.
-- Do not actively depict things like acts of terrorism (a military fighting members of a terror group is fine, but not e. g. a mission where one faction commits an actual terror attack)
+- Do not actively depict things like acts of terrorism (a military fighting members of a terror group is fine, but not e. g. a mission where one faction commits an actual terror attack and actively murders civilians etc.)
 - Avoid directly depicting the most extreme real-world groups like ISIS or the SS. You can take inspiration (e. g. unspecified, generic or fictional faction inspired by the real one) but there should not be any direct depiction or mentioning of the real group.
 - Do not upload banned logos / insignia, like e. g. a swastika or IS flag.
 - No direct depiction of currently ongoing real-life conflicts (e. g. no Russia-Ukraine), though taking inspiration is fine (e. g. Russia vs. modern day CDF)
