@@ -58,7 +58,7 @@ Consider the example of a motorized rifle company being supported by a tank plat
 
 ## Group Callsigns
 
-We usually also use these numbers as callsigns for player groups. Note that this only applies to factions with Soviet-style callsigns.
+For simplicity (technically not authentic), we usually also use these vehicle numbers as callsigns for player groups. Note that this only applies to factions with Soviet-style callsigns.
 
 To configure them, go into the groups PS_GroupCallsignAssigner component and enable it. Every group has one.
 
